@@ -1,0 +1,3656 @@
+/* IRMAN CSS BLOCK 1 */
+
+:root{--bg:#edf1f7;--ink:#17243a;--muted:#7c899c;--navy:#101c31;--gold:#c7a36b;--line:#e5eaf1;--shadow:0 18px 42px #172b480f,0 3px 9px #172b4808}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% -10%,#fff 0,transparent 42%),linear-gradient(135deg,#f4f6fa,#e9edf4);color:var(--ink);font-family:Tahoma,"Segoe UI",sans-serif;font-size:14px}button,input,select,textarea{font:inherit}button{cursor:pointer;transition:.18s}
+.app{min-height:100vh;display:grid;grid-template-columns:270px minmax(0,1fr)}.sidebar{background:linear-gradient(155deg,#203451,#101b2f 62%,#0a1425);color:#fff;padding:25px 17px 18px;display:flex;flex-direction:column;gap:25px;box-shadow:12px 0 40px #0b18301b;position:relative;overflow:hidden}.sidebar:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff10;border-radius:50%;right:-145px;top:210px;box-shadow:0 0 0 30px #ffffff05,0 0 0 65px #ffffff04;pointer-events:none}
+.brand{display:flex;align-items:center;gap:13px;padding:4px 9px 20px;border-bottom:1px solid #ffffff18}.brandmark{width:49px;height:49px;border-radius:16px;background:linear-gradient(145deg,#f1d9aa,#a77d43);display:grid;place-items:center;color:#17243a;font-size:26px;box-shadow:inset 0 2px 3px #fff9,0 9px 20px #0005}.brand b{display:block;font-size:15px}.brand small{display:block;color:#aebbd0;font-size:10px;margin-top:5px}
+.nav{display:grid;gap:8px;position:relative;z-index:1}.nav button{border:1px solid transparent;background:transparent;color:#c3ccda;text-align:right;padding:14px;border-radius:13px;font-size:13px}.nav button span{display:inline-grid;place-items:center;width:28px;height:27px;border-radius:8px;background:#ffffff0d;color:#d8bd8c;margin-left:8px}.nav button.active{background:linear-gradient(110deg,#ffffff20,#ffffff08);border-color:#ffffff18;color:#fff;box-shadow:inset 3px 0 #d4b47d,0 7px 20px #0002}.nav button:hover{background:#ffffff12;color:#fff}.side-bottom{margin-top:auto;border:1px solid #ffffff18;background:linear-gradient(145deg,#ffffff12,#ffffff05);border-radius:15px;padding:13px;color:#bac6d8;font-size:10px;line-height:2}
+.main{min-width:0}.topbar{height:82px;background:#ffffffdf;backdrop-filter:blur(18px);border-bottom:1px solid #e4e8ef;display:flex;align-items:center;justify-content:space-between;padding:0 34px;position:sticky;top:0;z-index:5}.topbar h1{font-size:18px;margin:0}.topmeta{color:var(--muted);font-size:11px;display:flex;gap:9px;align-items:center}.live-dot{width:7px;height:7px;border-radius:50%;background:#24a879;box-shadow:0 0 0 4px #24a87918}
+.content{padding:30px 34px 45px;max-width:1600px;margin:auto}.welcome{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:25px}.welcome h2{margin:0 0 8px;font-size:23px;letter-spacing:-.5px}.welcome p{margin:0;color:var(--muted);font-size:12px}
+.btn{border:0;border-radius:11px;padding:12px 17px;background:linear-gradient(145deg,#263b5b,#101c31);color:#fff;box-shadow:0 7px 15px #17294424,inset 0 1px #ffffff25;font-size:12px}.btn:hover{transform:translateY(-2px);box-shadow:0 11px 20px #17294430}.btn.gold{background:linear-gradient(145deg,#e2c590,#a77d43);color:#18243a;box-shadow:0 8px 18px #b68b4a36,inset 0 1px #fff9;font-weight:bold}.btn.light{background:linear-gradient(145deg,#fff,#eff2f6);color:#34435b;border:1px solid #e4e8ee;box-shadow:0 4px 10px #182b480b}.btn.danger{background:#fff0f0;color:#c54e55;box-shadow:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:17px;margin-bottom:23px}.stat{position:relative;overflow:hidden;background:linear-gradient(145deg,#fff,#f6f8fb);border:1px solid #fff;border-radius:17px;padding:20px;box-shadow:var(--shadow);min-height:132px}.stat:after{content:"";position:absolute;width:100px;height:100px;border-radius:50%;background:#d4b57b1c;left:-28px;bottom:-45px}.stat .label{color:var(--muted);font-size:11px}.stat .value{font-size:22px;font-weight:bold;margin:15px 0 6px}.stat small{color:#9aa4b3;font-size:10px}
+.panel{background:linear-gradient(145deg,#fff,#fbfcfe);border:1px solid #fff;border-radius:17px;box-shadow:var(--shadow);padding:21px;margin-bottom:19px}.panelhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}.panelhead h3{margin:0;font-size:14px}.muted{color:var(--muted)}
+.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.quick button{position:relative;overflow:hidden;padding:18px;text-align:right;background:linear-gradient(145deg,#fff,#f3f6fa);border:1px solid #e9edf3;border-radius:14px;color:var(--ink);box-shadow:0 5px 12px #1a2d4908}.quick button:hover{transform:translateY(-3px);box-shadow:0 12px 22px #1a2d4914}.quick b{display:block;margin-bottom:8px;font-size:13px}.quick span{font-size:10px;color:var(--muted)}
+.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:11px}table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{text-align:right;padding:13px 12px;border-bottom:1px solid var(--line)}th{color:#8792a4;font-size:10px;font-weight:normal;background:#f8f9fb}td{font-size:11px}tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:#fbfcfe}.tag{padding:5px 9px;border-radius:20px;background:#eaf6f1;color:#198461;font-size:10px}.tag.gray{background:#f0f2f5;color:#677387}.empty{text-align:center;color:var(--muted);padding:38px;font-size:12px}
+.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.field{display:grid;gap:8px}.field label{font-size:11px;color:#5e6c82}.field input,.field select,.field textarea{width:100%;border:1px solid #dfe5ed;background:linear-gradient(145deg,#fff,#fbfcfe);border-radius:10px;padding:12px 13px;color:var(--ink);outline:none;box-shadow:inset 0 1px 2px #1c2e4708}.field input:focus,.field select:focus,.field textarea:focus{border-color:#c5a16a;box-shadow:0 0 0 3px #c5a16a1b}.field.full{grid-column:1/-1}.actions{display:flex;gap:8px;margin-top:20px}
+.modalback{position:fixed;inset:0;background:#081326b8;backdrop-filter:blur(7px);display:none;align-items:center;justify-content:center;padding:15px;z-index:20}.modalback.show{display:flex}.modal{width:min(700px,100%);max-height:90vh;overflow:auto;background:linear-gradient(145deg,#fff,#f7f9fc);border:1px solid #ffffffa8;border-radius:20px;padding:23px;box-shadow:0 24px 55px #07132766}.modalhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.modalhead h3{margin:0;font-size:16px}.x{border:0;background:#edf0f5;border-radius:9px;padding:8px 12px;color:#42516a}
+.datebox{width:min(380px,100%);background:linear-gradient(145deg,#fff,#f7f9fc);border:1px solid #ffffffa8;border-radius:18px;padding:17px;box-shadow:0 24px 55px #07132766}.datehead{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:13px}.datehead button,.datehead select{border:1px solid var(--line);background:#f8f9fb;border-radius:9px;padding:8px;color:var(--ink)}.datehead strong{font-size:13px}.dategrid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}.dategrid div{padding:9px 0;font-size:11px}.dow{color:var(--muted);font-weight:bold}.day{border:0;border-radius:9px;background:transparent;color:var(--ink);padding:9px 0;font-size:11px}.day:hover{background:#f5f0e7}.day.other{color:#c2c8d1}.day.today{outline:1px solid var(--gold)}.day.selected{background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;box-shadow:0 4px 9px #101c3135}.datefoot{display:flex;justify-content:space-between;margin-top:14px}.toast{position:fixed;bottom:22px;left:22px;background:#172338;color:#fff;padding:12px 17px;border-radius:11px;z-index:40;box-shadow:0 20px 50px #0004;font-size:12px}
+.mobilemenu{display:none}
+.onboard{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:20px;background:radial-gradient(circle at 75% 15%,#31486a 0,#14233b 38%,#091426 100%)}.onboard.show{display:flex}.welcome-card{width:min(520px,100%);padding:38px 35px;border-radius:26px;background:linear-gradient(145deg,#fffffffa,#edf1f7);box-shadow:0 35px 100px #0008,inset 0 1px #fff;border:1px solid #ffffffb8;text-align:center;position:relative;overflow:hidden}.welcome-logo{width:76px;height:76px;border-radius:24px;margin:0 auto 20px;background:linear-gradient(145deg,#e5c995,#a77d43);display:grid;place-items:center;color:#17243a;font-size:38px;box-shadow:0 13px 26px #b58b4b45,inset 0 2px #fff}.welcome-card h2{margin:0 0 11px;font-size:23px;color:#17243a}.welcome-card p{color:#7b879b;font-size:12px;line-height:2;margin:0 0 25px}.welcome-card .field{text-align:right;margin-bottom:17px}.welcome-card .btn{width:100%;padding:14px}.onboard-note{font-size:10px;color:#9aa4b3;margin-top:17px}
+@media(max-width:950px){.app{grid-template-columns:1fr}.sidebar{display:none}.topbar{padding:0 19px}.content{padding:21px 17px}.mobilemenu{display:inline-block}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.stats{gap:9px}.stat{padding:14px;min-height:115px}.stat .value{font-size:18px}.welcome{align-items:flex-start;flex-direction:column}.quick{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.topmeta{display:none}.welcome-card{padding:30px 22px}}
+
+/* IRMAN seasonal 3D masthead */
+.topbar{height:auto;min-height:116px;padding:18px 30px;position:sticky;top:0;z-index:10;background:transparent;border:0;backdrop-filter:none;display:block}
+.masthead{position:relative;isolation:isolate;overflow:visible;min-height:88px;padding:18px 23px;border-radius:23px;color:#fff;background:linear-gradient(118deg,#182d48 0%,#294663 48%,#14263d 100%);border:1px solid #ffffff55;box-shadow:0 17px 32px #10233b35,inset 0 2px 2px #ffffff38,inset 0 -5px 12px #07172c66;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.masthead:before{content:"";position:absolute;inset:1px;border-radius:22px;background:linear-gradient(125deg,#ffffff16,transparent 36%,#ffffff08 70%,transparent);pointer-events:none;z-index:-1}
+.masthead:after{content:"";position:absolute;width:210px;height:210px;border-radius:50%;left:22%;top:-135px;border:1px solid #ffffff12;box-shadow:0 0 0 22px #ffffff06,0 0 0 48px #ffffff04;pointer-events:none;z-index:-1}
+.mast-brand{display:flex;align-items:center;gap:14px;min-width:0}
+.mast-logo{width:52px;height:52px;flex:0 0 52px;border-radius:17px;display:grid;place-items:center;font-size:27px;color:#192b42;background:linear-gradient(145deg,#f5dfb8,#b88d50 72%,#8b673b);box-shadow:0 9px 18px #07142670,inset 0 2px 3px #fff,inset 0 -3px 5px #805b2c66}
+.mast-title{font-size:17px;font-weight:800;line-height:1.6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mast-sub{font-size:10px;color:#d0dbea;margin-top:2px}
+.mast-page{font-size:11px;color:#e4c994;margin-top:5px}
+.mast-actions{display:flex;align-items:center;gap:11px;position:relative;z-index:2}
+.online-pill{display:flex;align-items:center;gap:8px;padding:10px 12px;border:1px solid #ffffff25;border-radius:13px;background:linear-gradient(145deg,#ffffff1d,#ffffff09);box-shadow:inset 0 1px #ffffff24;color:#eff6ff;font-size:10px;white-space:nowrap}
+.online-pill .live-dot{background:#54e0a4;box-shadow:0 0 0 4px #54e0a426,0 0 12px #54e0a477}
+.quick-toggle{width:43px;height:43px;border:1px solid #f4d8a277;border-radius:14px;background:linear-gradient(145deg,#f0d6a5,#b58a4e);color:#17283e;font-size:27px;line-height:1;box-shadow:0 7px 15px #07142655,inset 0 2px 2px #fff9,inset 0 -3px 5px #805b2c55;transition:transform .2s}
+.quick-toggle:hover{transform:translateY(-2px) rotate(90deg)}
+
+.mobilemenu{
+
+ width:43px!important;
+ height:43px!important;
+ min-width:43px!important;
+ padding:0!important;
+ display:flex!important;
+ align-items:center;
+ justify-content:center;
+ border:1px solid #f4d8a277!important;
+ border-radius:14px!important;
+ background:linear-gradient(145deg,#f0d6a5,#b58a4e)!important;
+ color:#17283e!important;
+ font-size:23px!important;
+ line-height:1!important;
+ box-shadow:0 7px 15px #07142655,inset 0 2px 2px #fff9,inset 0 -3px 5px #805b2c55!important;
+}
+@media(max-width:650px){
+ .mobilemenu{width:39px!important;height:39px!important;min-width:39px!important}
+}
+
+.quick-toggle[aria-expanded="true"]{transform:rotate(45deg)}
+.quick-glass{position:absolute;top:calc(100% - 3px);left:18px;width:min(390px,calc(100vw - 45px));padding:12px;border:1px solid #ffffff65;border-radius:18px;background:linear-gradient(145deg,#ffffffd9,#e9f0f8c9);box-shadow:0 18px 42px #08182e55,inset 0 1px #fff;backdrop-filter:blur(22px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;opacity:0;visibility:hidden;transform:translateY(-8px) scale(.98);transform-origin:top left;transition:.2s}
+.quick-glass.open{opacity:1;visibility:visible;transform:translateY(0) scale(1)}
+.quick-glass button{border:1px solid #ffffffc9;border-radius:12px;padding:13px 12px;text-align:right;color:#20334c;background:linear-gradient(145deg,#ffffffc9,#edf2f8a8);box-shadow:0 5px 12px #1c355018,inset 0 1px #fff;font-size:11px}
+.quick-glass button:hover{transform:translateY(-2px);background:#fff;box-shadow:0 9px 18px #1c355025}
+.quick-glass button span{display:block;font-size:9px;color:#78869a;margin-top:5px}
+body[data-season="spring"] .masthead{background:linear-gradient(118deg,#183b42,#28645b 52%,#19364a)}
+body[data-season="summer"] .masthead{background:linear-gradient(118deg,#172f4b,#315879 52%,#172b43)}
+body[data-season="autumn"] .masthead{background:linear-gradient(118deg,#382b2b,#725039 52%,#293449)}
+body[data-season="winter"] .masthead{background:linear-gradient(118deg,#17283f,#40566c 52%,#17253a)}
+body[data-season="spring"] .mast-logo{background:linear-gradient(145deg,#d8e9bd,#83b18a 72%,#4d8069)}
+body[data-season="summer"] .mast-logo{background:linear-gradient(145deg,#f7e2ae,#d0a45c 72%,#9a713b)}
+body[data-season="autumn"] .mast-logo{background:linear-gradient(145deg,#f0d0a2,#bd8050 72%,#825137)}
+body[data-season="winter"] .mast-logo{background:linear-gradient(145deg,#e3edf4,#9db4c7 72%,#627f9b)}
+@media(max-width:650px){.topbar{padding:12px 12px 8px}.masthead{padding:14px 13px;border-radius:18px;min-height:78px;gap:8px}.mast-logo{width:43px;height:43px;flex-basis:43px;border-radius:14px}.mast-title{font-size:14px}.mast-sub{font-size:9px}.mast-page{font-size:10px}.mast-actions{gap:7px}.online-pill{padding:8px;font-size:9px}.quick-toggle{width:39px;height:39px}.quick-glass{left:0;width:min(360px,calc(100vw - 26px))}}
+@media(max-width:390px){.online-pill{font-size:0;gap:0}.online-pill .live-dot{width:8px;height:8px}.mast-sub{display:none}}
+
+/* Appearance sliders */
+.field input[type="range"]{padding:0;height:30px;accent-color:#b58b4b;cursor:pointer;background:transparent;box-shadow:none;border:0}
+.field label output{float:left;color:var(--gold);font-weight:bold;font-size:12px;direction:ltr}
+.appearance-preview{transition:border-radius .12s,font-size .12s}
+
+.sidebar-backdrop{display:none}
+@media(max-width:950px){
+ .sidebar{
+  display:flex;position:fixed;right:0;top:0;bottom:0;
+  width:min(300px,86vw);height:100vh;height:100dvh;
+  z-index:31;overflow-y:auto;
+  transform:translateX(105%);transition:transform .25s ease;
+ }
+ .sidebar.open{transform:translateX(0)}
+ .sidebar-backdrop{
+  display:block;position:fixed;inset:0;background:#08132699;
+  backdrop-filter:blur(3px);z-index:30;
+  opacity:0;visibility:hidden;transition:.25s;
+ }
+ .sidebar-backdrop.open{opacity:1;visibility:visible}
+ body.menu-open{overflow:hidden}
+}
+
+
+.mast-buttons{display:flex;flex-direction:column;align-items:center;gap:3px;flex-shrink:0}
+.mast-buttons #menuBtn,.mast-buttons #quickToggle{
+ width:30px!important;height:30px!important;min-width:30px!important;
+ padding:0!important;border-radius:9px!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+}
+.mast-buttons #menuBtn{
+ background:linear-gradient(145deg,#f0d6a5,#b58a4e)!important;
+ color:#17283e!important;border:1px solid #f4d8a277!important;
+ font-size:17px!important;
+ box-shadow:0 4px 9px #07142655,inset 0 2px 2px #fff9!important;
+}
+.mast-buttons #quickToggle{font-size:22px!important;line-height:1!important}
+
+
+/* Icy champagne gold buttons */
+.mast-buttons #menuBtn,
+.mast-buttons #quickToggle{
+ background:linear-gradient(145deg,#fff9e9 0%,#eadbb8 48%,#c9b88f 100%)!important;
+ color:#26364b!important;
+ border:1px solid #fff4d8!important;
+ box-shadow:0 3px 9px #17283e30,inset 0 2px 3px #ffffffd9,inset 0 -2px 4px #a9956d55!important;
+}
+@media(min-width:651px){
+ .mast-buttons{display:flex;flex-direction:row;gap:8px}
+ .mast-buttons #menuBtn,.mast-buttons #quickToggle{
+  width:43px!important;height:43px!important;min-width:43px!important;
+ }
+}
+@media(max-width:650px){
+ .mast-buttons{display:flex;flex-direction:column;align-items:center;gap:3px}
+ .mast-buttons #menuBtn,.mast-buttons #quickToggle{
+  width:30px!important;height:30px!important;min-width:30px!important;
+  border-radius:9px!important;
+ }
+}
+
+
+/* Final compact button layout */
+.mast-buttons #menuBtn,
+.mast-buttons #quickToggle{
+ width:30px!important;
+ height:30px!important;
+ min-width:30px!important;
+ max-width:30px!important;
+ padding:0!important;
+ border-radius:9px!important;
+}
+@media(min-width:651px){
+ .mast-buttons #menuBtn{display:none!important}
+ .mast-buttons{display:flex;flex-direction:row}
+}
+@media(max-width:650px){
+ .mast-buttons{display:flex;flex-direction:column;align-items:center;gap:3px}
+ .mast-buttons #menuBtn{display:flex!important}
+}
+
+
+/* Irman responsive mast buttons - final */
+.mast-buttons{
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ gap:3px;
+ flex-shrink:0;
+}
+.mast-buttons #menuBtn,
+.mast-buttons #quickToggle{
+ width:30px!important;
+ height:30px!important;
+ min-width:30px!important;
+ max-width:30px!important;
+ padding:0!important;
+ border-radius:9px!important;
+ display:flex!important;
+ align-items:center!important;
+ justify-content:center!important;
+ background:linear-gradient(145deg,#fff9e9 0%,#eadbb8 48%,#c9b88f 100%)!important;
+ color:#26364b!important;
+ border:1px solid #fff4d8!important;
+ box-shadow:0 3px 9px #17283e30,inset 0 2px 3px #ffffffd9,inset 0 -2px 4px #a9956d55!important;
+}
+.mast-buttons #menuBtn{font-size:17px!important}
+.mast-buttons #quickToggle{font-size:22px!important;line-height:1!important}
+@media(min-width:651px){
+ .mast-buttons{flex-direction:row;gap:8px}
+ .mast-buttons #menuBtn{display:none!important}
+ .mast-buttons #quickToggle{
+  width:30px!important;height:30px!important;
+ }
+}
+@media(max-width:650px){
+ .mast-buttons{flex-direction:column;gap:3px}
+ .mast-buttons #menuBtn{display:flex!important}
+}
+
+
+/* IRMAN_HEADER_SEASON_STATUS_V1 */
+.masthead .mast-actions{
+ display:flex;
+ flex-direction:column;
+ align-items:flex-end;
+ justify-content:center;
+ gap:8px;
+}
+.mast-statusline{
+ display:flex;
+ align-items:center;
+ justify-content:flex-end;
+ gap:9px;
+}
+.season-sticker{
+ width:36px;height:36px;flex:0 0 36px;
+ display:grid;place-items:center;
+ border:1px solid #ffffff45;border-radius:12px;
+ background:linear-gradient(145deg,#ffffff30,#ffffff0c);
+ box-shadow:inset 0 1px 2px #ffffff55,0 5px 12px #07142635;
+ font-size:21px;
+}
+.mast-actions .online-pill{
+ direction:ltr;
+ font-size:10px;
+ min-height:34px;
+ padding:8px 12px;
+}
+.mast-actions .online-pill span:last-child{
+ display:inline!important;
+ font-size:10px!important;
+ letter-spacing:.7px;
+ white-space:nowrap;
+}
+.mast-actions .mast-buttons{display:flex;flex-direction:row;gap:7px}
+@media(max-width:650px){
+ .masthead .mast-actions{gap:6px}
+ .mast-statusline{gap:6px}
+ .season-sticker{width:30px;height:30px;flex-basis:30px;font-size:18px;border-radius:10px}
+ .mast-actions .online-pill{min-height:30px;padding:6px 8px;font-size:10px!important}
+ .mast-actions .online-pill span:last-child{font-size:9px!important}
+}
+@media(max-width:390px){
+ .mast-actions .online-pill{font-size:10px!important;gap:6px!important}
+ .mast-actions .online-pill span:last-child{display:inline!important}
+ .mast-actions .online-pill .live-dot{width:7px;height:7px;min-width:7px}
+}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 2 */
+
+@font-face{font-family:Shabnam;src:url('./fonts/Shabnam.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Shabnam;src:url('./fonts/Shabnam-Light.woff2') format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:Shabnam;src:url('./fonts/Shabnam-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Shabnam;src:url('./fonts/Shabnam-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+*{font-family:Shabnam,Tahoma,sans-serif!important}
+.settings-home{max-width:760px;margin:12px auto 30px}
+.settings-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.settings-heading h2{font-size:23px;margin:0 0 7px}
+.settings-heading p{font-size:12px;color:var(--muted);margin:0}
+.settings-heading-icon{width:50px;height:50px;border-radius:17px;background:linear-gradient(145deg,#e4c995,#a77d43);display:grid;place-items:center;font-size:25px;box-shadow:0 7px 17px #b58b4b35}
+.settings-group{background:#fff;border:1px solid #e8edf3;border-radius:20px;padding:15px;box-shadow:var(--shadow)}
+.settings-group-title{font-size:12px;font-weight:700;color:#9a8058;padding:5px 8px 13px}
+.settings-list{display:grid}
+.settings-item{width:100%;display:flex;align-items:center;gap:13px;text-align:right;padding:14px 8px;border:0;border-bottom:1px solid #edf0f4;background:transparent;color:var(--ink);cursor:pointer}
+.settings-item:last-child{border-bottom:0}
+.settings-item:active{background:#f7f8fa}
+.settings-icon{width:43px;height:43px;flex:0 0 43px;border-radius:14px;background:linear-gradient(145deg,#f5f6f8,#e9edf2);display:grid;place-items:center;font-size:21px;color:#a27c43}
+.settings-item-text{display:grid;gap:5px;flex:1}
+.settings-item-text b{font-size:13px;font-weight:700}
+.settings-item-text small{font-size:10px;color:#8994a5;font-weight:400}
+.settings-arrow{font-size:25px;color:#a5adba}
+.settings-detail{max-width:760px;margin:12px auto}
+.settings-back{border:0;background:#fff;border-radius:12px;padding:12px 17px;color:#35445c;box-shadow:0 3px 12px #17294410;cursor:pointer;margin-bottom:15px}
+.settings-detail-card{background:#fff;border:1px solid #e8edf3;border-radius:20px;padding:23px;box-shadow:var(--shadow)}
+.settings-detail-card h2{font-size:19px;margin:0 0 9px}
+.settings-detail-card p{font-size:12px;color:var(--muted)}
+.settings-coming{margin-top:22px;padding:18px;border-radius:14px;background:#f5f7fa;color:#78869a;font-size:12px;line-height:2}
+@media(max-width:600px){
+.settings-home,.settings-detail{margin:8px 0 20px}
+.settings-group{padding:10px;border-radius:17px}
+.settings-item{gap:10px;padding:13px 5px}
+.settings-icon{width:40px;height:40px;flex-basis:40px}
+.settings-item-text b{font-size:12px}
+.settings-item-text small{font-size:9px}
+.settings-detail-card{padding:18px}
+}
+/* Appearance sliders */
+.field input[type="range"]{padding:0;height:30px;accent-color:#b58b4b;cursor:pointer;background:transparent;box-shadow:none;border:0}
+.field label output{float:left;color:var(--gold);font-weight:bold;font-size:12px;direction:ltr}
+.appearance-preview{transition:border-radius .12s,font-size .12s}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 3 */
+
+@font-face{font-family:Shabnam;src:url('./fonts/Shabnam.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Shabnam;src:url('./fonts/Shabnam-Light.woff2') format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:Shabnam;src:url('./fonts/Shabnam-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Shabnam;src:url('./fonts/Shabnam-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+*{font-family:Shabnam,Tahoma,sans-serif!important}
+.settings-home{max-width:760px;margin:12px auto 30px}
+.settings-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.settings-heading h2{font-size:23px;margin:0 0 7px}
+.settings-heading p{font-size:12px;color:var(--muted);margin:0}
+.settings-heading-icon{width:50px;height:50px;border-radius:17px;background:linear-gradient(145deg,#e4c995,#a77d43);display:grid;place-items:center;font-size:25px;box-shadow:0 7px 17px #b58b4b35}
+.settings-group{background:#fff;border:1px solid #e8edf3;border-radius:20px;padding:15px;box-shadow:var(--shadow)}
+.settings-group-title{font-size:12px;font-weight:700;color:#9a8058;padding:5px 8px 13px}
+.settings-list{display:grid}
+.settings-item{width:100%;display:flex;align-items:center;gap:13px;text-align:right;padding:14px 8px;border:0;border-bottom:1px solid #edf0f4;background:transparent;color:var(--ink);cursor:pointer}
+.settings-item:last-child{border-bottom:0}
+.settings-item:active{background:#f7f8fa}
+.settings-icon{width:43px;height:43px;flex:0 0 43px;border-radius:14px;background:linear-gradient(145deg,#f5f6f8,#e9edf2);display:grid;place-items:center;font-size:21px;color:#a27c43}
+.settings-item-text{display:grid;gap:5px;flex:1}
+.settings-item-text b{font-size:13px;font-weight:700}
+.settings-item-text small{font-size:10px;color:#8994a5;font-weight:400}
+.settings-arrow{font-size:25px;color:#a5adba}
+.settings-detail{max-width:760px;margin:12px auto}
+.settings-back{border:0;background:#fff;border-radius:12px;padding:12px 17px;color:#35445c;box-shadow:0 3px 12px #17294410;cursor:pointer;margin-bottom:15px}
+.settings-detail-card{background:#fff;border:1px solid #e8edf3;border-radius:20px;padding:23px;box-shadow:var(--shadow)}
+.settings-detail-card h2{font-size:19px;margin:0 0 9px}
+.settings-detail-card p{font-size:12px;color:var(--muted)}
+.settings-coming{margin-top:22px;padding:18px;border-radius:14px;background:#f5f7fa;color:#78869a;font-size:12px;line-height:2}
+@media(max-width:600px){
+.settings-home,.settings-detail{margin:8px 0 20px}
+.settings-group{padding:10px;border-radius:17px}
+.settings-item{gap:10px;padding:13px 5px}
+.settings-icon{width:40px;height:40px;flex-basis:40px}
+.settings-item-text b{font-size:12px}
+.settings-item-text small{font-size:9px}
+.settings-detail-card{padding:18px}
+}
+/* IRMAN appearance settings */
+body{font-size:var(--irman-font-size,14px)}
+.settings-group,.settings-detail-card,.appearance-preview{border-radius:var(--irman-radius,18px)}
+body[data-theme="classic"] .masthead{background:linear-gradient(120deg,#26364b,#53677d,#26364b)}
+body[data-theme="luxury"] .masthead{background:linear-gradient(120deg,#30251d,#85653b,#30251d)}
+body[data-theme="nature"] .masthead{background:linear-gradient(120deg,#183d32,#39775a,#183d32)}
+body[data-theme="ocean"] .masthead{background:linear-gradient(120deg,#102f4c,#287a91,#102f4c)}
+body[data-density="compact"] .settings-item{padding-top:9px;padding-bottom:9px}
+body[data-density="compact"] .content{padding-top:20px}
+body[data-font="default"] *{font-family:Tahoma,"Segoe UI",sans-serif!important}
+body[data-font="shabnam"] *{font-family:Shabnam,Tahoma,sans-serif!important}
+.appearance-preview{display:flex;align-items:center;gap:12px;padding:15px;margin-top:18px;background:var(--bg);border:1px solid var(--line)}
+.appearance-preview-dot{width:35px;height:35px;border-radius:12px;background:linear-gradient(145deg,#e4c995,#a77d43);box-shadow:0 4px 12px #a77d4333}
+.appearance-preview div{display:grid;gap:5px}
+.appearance-preview small{font-size:11px;color:var(--muted)}
+body[data-mode="dark"]{background:#111827!important;color:#e5eaf2!important;--bg:#182235;--ink:#e5eaf2;--muted:#a5b1c3;--line:#354258;--shadow:0 12px 30px #0005}
+body[data-mode="dark"] .topbar,
+body[data-mode="dark"] .settings-group,
+body[data-mode="dark"] .settings-detail-card,
+body[data-mode="dark"] .card,
+body[data-mode="dark"] .panel{background:#1c293d!important;color:#e5eaf2!important;border-color:#354258!important}
+body[data-mode="dark"] .settings-item{color:#e5eaf2;border-color:#354258}
+body[data-mode="dark"] .settings-icon{background:#293950;color:#e2c58f}
+body[data-mode="dark"] input,
+body[data-mode="dark"] select,
+body[data-mode="dark"] textarea{background:#182235!important;color:#e5eaf2!important;border-color:#45536a!important}
+body[data-mode="dark"] .settings-coming,
+body[data-mode="dark"] .appearance-preview{background:#26354b;color:#d4deeb;border-color:#354258}
+body[data-mode="dark"] .topbar h1{color:#e5eaf2}
+/* Appearance sliders */
+.field input[type="range"]{padding:0;height:30px;accent-color:#b58b4b;cursor:pointer;background:transparent;box-shadow:none;border:0}
+.field label output{float:left;color:var(--gold);font-weight:bold;font-size:12px;direction:ltr}
+.appearance-preview{transition:border-radius .12s,font-size .12s}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 4 */
+
+.security-lock{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:20px;background:radial-gradient(circle at 75% 15%,#31486a 0,#14233b 38%,#091426 100%)}
+.security-lock.show{display:flex}
+.security-lock-card{width:min(420px,100%);padding:32px 26px;border-radius:24px;background:linear-gradient(145deg,#fff,#edf1f7);box-shadow:0 35px 100px #0008;text-align:center}
+.security-lock-card h2{margin:0 0 10px;color:#17243a}
+.security-lock-card>p{font-size:12px;color:#7b879b;line-height:2}
+.security-lock-card .field{text-align:right;margin:20px 0}
+.security-lock-card .btn{width:100%;padding:14px}
+.security-lock-message{min-height:20px;color:#c03945}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 5 */
+
+/* Desktop sidebar */
+@media(min-width:951px){
+ .app{grid-template-columns:270px minmax(0,1fr)!important}
+ .sidebar{
+  display:flex!important;
+  position:relative!important;
+  right:auto!important;
+  top:auto!important;
+  bottom:auto!important;
+  width:auto!important;
+  height:auto!important;
+  transform:none!important;
+  z-index:auto!important;
+ }
+ .sidebar-backdrop{display:none!important}
+ .mast-buttons{display:flex!important;flex-direction:row!important;gap:8px!important}
+ .mast-buttons #menuBtn{display:none!important}
+}
+
+/* Mobile and tablet sidebar */
+@media(max-width:950px){
+ .app{grid-template-columns:1fr!important}
+ .sidebar{
+  display:flex!important;
+  position:fixed!important;
+  right:0!important;
+  top:0!important;
+  bottom:0!important;
+  width:min(300px,86vw)!important;
+  height:100vh!important;
+  height:100dvh!important;
+  z-index:100!important;
+  transform:translateX(105%);
+  transition:transform .25s ease!important;
+  overflow-y:auto!important;
+ }
+ .sidebar.open{transform:translateX(0)!important}
+ .sidebar-backdrop{
+  display:block!important;
+  position:fixed!important;
+  inset:0!important;
+  z-index:99!important;
+  opacity:0;
+  visibility:hidden;
+  background:#08132699!important;
+  backdrop-filter:blur(3px);
+ }
+ .sidebar-backdrop.open{opacity:1!important;visibility:visible!important}
+ .mast-buttons{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  gap:3px!important;
+ }
+ .mast-buttons #menuBtn{display:flex!important}
+}
+
+/* Exact button dimensions and appearance */
+.mast-buttons #menuBtn,
+.mast-buttons #quickToggle{
+ width:30px!important;
+ height:30px!important;
+ min-width:30px!important;
+ max-width:30px!important;
+ min-height:30px!important;
+ max-height:30px!important;
+ padding:0!important;
+ border-radius:9px!important;
+ align-items:center!important;
+ justify-content:center!important;
+ background:linear-gradient(145deg,#fff9e9 0%,#eadbb8 48%,#c9b88f 100%)!important;
+ color:#26364b!important;
+ border:1px solid #fff4d8!important;
+ box-shadow:0 3px 9px #17283e30,inset 0 2px 3px #ffffffd9,inset 0 -2px 4px #a9956d55!important;
+}
+.mast-buttons #menuBtn{font-size:17px!important}
+.mast-buttons #quickToggle{font-size:22px!important;line-height:1!important}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 6 */
+
+/* Premium glass financial dashboard */
+.finance-welcome{
+ padding:18px 22px;
+ border-radius:20px;
+ background:linear-gradient(115deg,#172d49,#294968 55%,#17283f);
+ border:1px solid #ffffff50;
+ box-shadow:0 12px 28px #142b4728,inset 0 1px 2px #ffffff45;
+ color:#fff;
+}
+.finance-welcome h2{color:#fff}
+.finance-welcome p{color:#c6d5e5}
+.finance-stats .stat{
+ min-height:145px;
+ padding:19px;
+ border-radius:19px;
+ background:linear-gradient(145deg,#fff,#edf3f8 65%,#e4ebf3);
+ border:1px solid #ffffff;
+ box-shadow:0 11px 24px #172e4917,inset 0 2px 3px #fff,inset 0 -3px 8px #8299b51b;
+}
+.finance-stats .stat:before{
+ content:"";
+ display:grid;
+ place-items:center;
+ width:39px;height:39px;
+ margin-bottom:12px;
+ border-radius:13px;
+ background:linear-gradient(145deg,#496c8c,#1c3552);
+ color:#fff;
+ font-size:21px;
+ font-weight:bold;
+ box-shadow:0 6px 12px #172e4935,inset 0 2px 3px #ffffff70;
+}
+.finance-stats .stat:nth-child(1):before{content:"↙"}
+.finance-stats .stat:nth-child(2):before{content:"↗"}
+.finance-stats .stat:nth-child(3):before{content:"◈"}
+.finance-stats .stat:nth-child(4):before{content:"▤"}
+.finance-stats .stat .label{font-weight:700;color:#667991}
+.finance-stats .stat .value{color:#1b3553;font-size:21px;font-weight:800}
+.finance-panel{
+ padding:20px;
+ border-radius:21px;
+ background:linear-gradient(145deg,#fdfefe,#eef3f8);
+ border:1px solid #fff;
+ box-shadow:0 13px 30px #172e4918,inset 0 1px 2px #fff;
+}
+.finance-panel .panelhead{
+ padding-bottom:14px;
+ border-bottom:1px solid #dce5ee;
+}
+.finance-panel .panelhead h3{font-size:15px;color:#1b3553}
+.finance-ledger-count{font-size:10px;color:#8292a6}
+.finance-ledger-list{display:grid;gap:10px}
+.finance-entry{
+ display:flex;
+ align-items:center;
+ gap:13px;
+ min-width:0;
+ padding:13px 14px;
+ border-radius:16px;
+ background:linear-gradient(120deg,#fff,#f0f4f8);
+ border:1px solid #e4ebf2;
+ box-shadow:0 5px 12px #1a304a0b,inset 0 1px 2px #fff;
+ transition:transform .2s ease,box-shadow .2s ease;
+}
+.finance-entry:hover{
+ transform:translateY(-2px);
+ box-shadow:0 9px 18px #1a304a17,inset 0 1px 2px #fff;
+}
+.finance-entry-icon{
+ flex:0 0 42px;
+ width:42px;height:42px;
+ display:grid;
+ place-items:center;
+ border-radius:14px;
+ font-size:22px;
+ font-weight:bold;
+}
+.finance-entry.income .finance-entry-icon{
+ color:#087d70;
+ background:linear-gradient(145deg,#e1f8f1,#bce9dc);
+ box-shadow:0 5px 10px #168d7520,inset 0 2px 3px #fff;
+}
+.finance-entry.expense .finance-entry-icon{
+ color:#b36b37;
+ background:linear-gradient(145deg,#fff0df,#f5d6b7);
+ box-shadow:0 5px 10px #b36b3720,inset 0 2px 3px #fff;
+}
+.finance-entry-main{flex:1;min-width:0}
+.finance-entry-title{
+ color:#263d58;
+ font-size:12px;
+ font-weight:800;
+ overflow:hidden;
+ text-overflow:ellipsis;
+ white-space:nowrap;
+}
+.finance-entry-meta{
+ display:flex;
+ flex-wrap:wrap;
+ gap:8px;
+ margin-top:7px;
+ color:#8795a7;
+ font-size:10px;
+}
+.finance-entry-unit{
+ color:#536b86;
+ background:#e8eef5;
+ padding:3px 7px;
+ border-radius:7px;
+}
+.finance-entry-side{
+ display:flex;
+ flex-direction:column;
+ align-items:flex-end;
+ gap:7px;
+ flex-shrink:0;
+}
+.finance-entry-type{
+ font-size:9px;
+ padding:4px 9px;
+ border-radius:20px;
+}
+.finance-entry.income .finance-entry-type{
+ color:#087d70;background:#def4eb;
+}
+.finance-entry.expense .finance-entry-type{
+ color:#a96836;background:#fbeada;
+}
+.finance-entry-side strong{
+ font-size:12px;
+ color:#087d70;
+ white-space:nowrap;
+}
+.finance-entry.expense .finance-entry-side strong{color:#a96836}
+@media(max-width:560px){
+ .finance-welcome{padding:15px;border-radius:16px}
+ .finance-stats{gap:9px}
+ .finance-stats .stat{min-height:130px;padding:13px;border-radius:15px}
+ .finance-stats .stat:before{width:34px;height:34px;font-size:18px}
+ .finance-stats .stat .value{font-size:17px}
+ .finance-panel{padding:13px;border-radius:17px}
+ .finance-entry{gap:9px;padding:11px 9px;border-radius:13px}
+ .finance-entry-icon{flex-basis:36px;width:36px;height:36px}
+ .finance-entry-title{font-size:11px}
+ .finance-entry-side strong{font-size:10px}
+ .finance-entry-meta{font-size:9px;gap:5px}
+}
+
+/* IRMAN - refined 3D dashboard cards */
+.topbar{
+  background:rgba(239,244,250,.76);
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+}
+.masthead{
+  border:1px solid rgba(255,255,255,.42);
+  box-shadow:0 13px 28px rgba(13,31,55,.28),
+  inset 0 2px 3px rgba(255,255,255,.3),
+  inset 0 -4px 9px rgba(5,18,35,.25);
+}
+.irman-overview{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:12px;
+  margin:0 0 18px;
+  direction:rtl;
+}
+.irman-card{
+  position:relative;
+  min-width:0;
+  min-height:108px;
+  padding:10px 8px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  border:1px solid rgba(255,255,255,.85);
+  border-radius:15px;
+  box-shadow:0 7px 15px rgba(20,39,67,.12),
+  inset 0 2px 3px #fff,
+  inset 0 -3px 7px rgba(35,55,80,.08);
+  transition:transform .2s,box-shadow .2s;
+}
+.irman-card:hover{
+  transform:translateY(-3px);
+  box-shadow:0 12px 22px rgba(20,39,67,.19),inset 0 2px 3px #fff;
+}
+.irman-card:after{
+  content:"";
+  position:absolute;
+  width:90px;height:90px;
+  border-radius:50%;
+  left:-35px;bottom:-52px;
+  background:rgba(255,255,255,.22);
+  pointer-events:none;
+}
+.irman-icon{
+  width:37px;height:37px;
+  display:grid;place-items:center;
+  border-radius:12px;
+  margin:0 auto 6px;
+  background:linear-gradient(145deg,#fff,#dce6f1);
+  box-shadow:3px 4px 9px rgba(20,40,70,.15),inset 1px 1px 3px #fff;
+  color:#284a70;
+}
+.irman-icon svg{width:24px;height:24px}
+.irman-label{
+  width:100%;
+  font-size:10px;
+  font-weight:800;
+  color:#52647a;
+  text-align:center;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.irman-value{
+  max-width:100%;
+  font-size:clamp(11px,1.25vw,17px);
+  font-weight:900;
+  color:#172d49;
+  margin:5px 0 3px;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  direction:rtl;
+  text-align:center;
+}
+.irman-note{
+  max-width:100%;
+  font-size:8px;
+  color:#77869a;
+  text-align:center;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.irman-income{background:linear-gradient(145deg,#f8fcff,#dcecff)}
+.irman-expense{background:linear-gradient(145deg,#fffafa,#f4e5e8)}
+.irman-expense .irman-icon{color:#8e4050}
+.irman-cash{background:linear-gradient(145deg,#f7fffc,#dcefe9)}
+.irman-cash .irman-icon{color:#28735f}
+.irman-reserve{background:linear-gradient(145deg,#fffdf7,#f1e8d2)}
+.irman-reserve .irman-icon{color:#92702e}
+
+/* ??????? ??????? ?? ????? ??????? */
+body[data-theme="classic"] .irman-card{background:linear-gradient(145deg,#f7faff,#dce5ef)}
+body[data-theme="luxury"] .irman-card{background:linear-gradient(145deg,#fffaf0,#ead9bd)}
+body[data-theme="nature"] .irman-card{background:linear-gradient(145deg,#f5fff8,#d9ebdf)}
+body[data-theme="ocean"] .irman-card{background:linear-gradient(145deg,#f2fcff,#d5eaf1)}
+
+@media(max-width:950px){
+  .irman-overview{gap:7px}
+  .irman-card{min-height:100px;padding:8px 5px;border-radius:12px}
+  .irman-icon{width:32px;height:32px;border-radius:10px}
+  .irman-icon svg{width:21px;height:21px}
+  .irman-label{font-size:9px}
+  .irman-value{font-size:clamp(9px,1.5vw,14px)}
+  .irman-note{font-size:7px}
+}
+@media(max-width:560px){
+  .irman-overview{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+  .irman-card{min-height:91px;padding:7px 3px}
+  .irman-icon{width:27px;height:27px;margin-bottom:5px}
+  .irman-icon svg{width:18px;height:18px}
+  .irman-label{font-size:8px}
+  .irman-value{font-size:9px;margin:4px 0 2px}
+  .irman-note{font-size:6px}
+}
+
+/* IRMAN - LUXURY GLASS DIVIDER */
+.irman-divider{
+  height:18px;
+  margin:0 2px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  isolation:isolate;
+}
+.irman-divider:before{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  height:1px;
+  border-radius:20px;
+  background:linear-gradient(90deg,
+    transparent 0%,
+    #91a9c5 14%,
+    #dce8f4 34%,
+    #d8bd7d 50%,
+    #dce8f4 66%,
+    #91a9c5 86%,
+    transparent 100%);
+  box-shadow:0 1px 3px #7890aa55,0 0 7px #c5d5e855;
+}
+.irman-divider span{
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  width:96px;
+  height:8px;
+  border-radius:20px;
+  background:linear-gradient(180deg,#ffffff 0%,#e8edf4 24%,#c6d3e2 52%,#f2dfae 76%,#b99b60 100%);
+  border:1px solid #ffffffcc;
+  box-shadow:
+    0 3px 7px #243d5c35,
+    0 0 12px #d7bd7b55,
+    inset 0 1px 2px #ffffff;
+}
+.irman-divider span:after{
+  content:"";
+  position:absolute;
+  width:13px;
+  height:13px;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%) rotate(45deg);
+  border-radius:3px;
+  background:linear-gradient(135deg,#fff8df,#d9bd7a 55%,#a9894e);
+  border:1px solid #fff3cf;
+  box-shadow:0 2px 5px #34496755,inset 0 1px 2px #fff;
+}
+
+
+/* IRMAN - premium masthead refinement */
+.masthead{
+  min-height:96px;
+  padding:19px 25px;
+  border:1px solid #ffffff70;
+  background-image:
+    radial-gradient(ellipse at 12% 0%,#ffffff22,transparent 42%),
+    linear-gradient(118deg,#101f35 0%,#294764 48%,#14263e 100%);
+  box-shadow:
+    0 22px 42px #0b1c3038,
+    0 5px 12px #0b1c301c,
+    inset 0 2px 2px #ffffff42,
+    inset 0 -7px 14px #07142666;
+}
+.masthead:before{
+  inset:2px;
+  border-radius:21px;
+  background:
+    linear-gradient(115deg,#ffffff18,transparent 32%,#ffffff08 68%,transparent),
+    linear-gradient(0deg,transparent 80%,#ffffff0b);
+}
+.mast-logo{
+  width:58px;
+  height:58px;
+  flex-basis:58px;
+  border-radius:19px;
+  border:1px solid #fff9;
+  font-size:30px;
+  background:linear-gradient(145deg,#fff0cf 0%,#d7b477 48%,#8d693b 100%);
+  box-shadow:
+    0 11px 22px #06142688,
+    0 0 0 4px #ffffff0b,
+    inset 0 2px 3px #fff,
+    inset 0 -4px 7px #76532988;
+}
+.mast-title{
+  font-size:19px;
+  font-weight:900;
+  letter-spacing:-.3px;
+  text-shadow:0 2px 9px #07142666;
+}
+.mast-sub{
+  font-size:10px;
+  letter-spacing:.15px;
+  color:#dce7f3;
+}
+.mast-page{
+  color:#f0d5a4;
+  font-size:11px;
+  text-shadow:0 1px 5px #0005;
+}
+.online-pill{
+  padding:11px 15px;
+  border-color:#ffffff38;
+  background:linear-gradient(145deg,#ffffff25,#ffffff09);
+  box-shadow:0 6px 15px #06142622,inset 0 1px #ffffff40;
+}
+.quick-toggle,.mobilemenu{
+  border-radius:15px!important;
+  box-shadow:0 9px 18px #06142666,inset 0 2px 3px #fff,inset 0 -4px 6px #805b2c66!important;
+}
+.masthead .mast-actions{
+  gap:12px;
+}
+@media(max-width:650px){
+  .masthead{min-height:76px;padding:12px 12px}
+  .mast-logo{width:43px;height:43px;flex-basis:43px;border-radius:14px}
+  .mast-title{font-size:14px}
+  .mast-sub{font-size:9px}
+}
+
+
+/* IRMAN_PROFILE_HEADER_V1 */
+.masthead{position:relative;min-height:108px;padding:17px 22px;background:linear-gradient(115deg,#101d39,#1d355d 55%,#263f66);box-shadow:0 12px 30px rgba(8,20,43,.22)}
+.mast-brand{align-items:center;gap:15px}
+.mast-logo{width:66px;height:66px;min-width:66px;padding:0;border:2px solid #d9bd7a;border-radius:20px;background:linear-gradient(145deg,#f3dfaa,#b58a42);display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:32px;cursor:pointer}
+.mast-logo img{width:100%;height:100%;object-fit:cover}
+.mast-title{color:#fff;font-weight:900}
+.mast-sub{color:#d5deec}
+.online-pill{display:flex;align-items:center;gap:9px;padding:9px 14px;border:1px solid rgba(105,235,160,.25);border-radius:30px;background:rgba(13,40,44,.48);color:#e8fff0;font-weight:800}
+.online-pill .live-dot{width:10px;height:10px;min-width:10px;border-radius:50%;background:#32e783;box-shadow:0 0 7px #32e783,0 0 15px rgba(50,231,131,.8);animation:irmanOnlinePulse 1.5s infinite}
+@keyframes irmanOnlinePulse{50%{opacity:.5;box-shadow:0 0 3px #32e783}}
+@media(max-width:650px){.masthead{padding:12px;min-height:88px}.mast-logo{width:52px;height:52px;min-width:52px}.mast-brand{gap:10px}.online-pill{padding:7px 10px;font-size:12px}}
+
+
+/* IRMAN_SEASONAL_ATMOSPHERE_V1 */
+.masthead{overflow:hidden}
+.masthead .seasonal-atmosphere{
+ position:absolute;inset:0;z-index:0;
+ border-radius:inherit;overflow:hidden;
+ pointer-events:none;opacity:.38;
+}
+.masthead .mast-brand,.masthead .mast-actions{
+ position:relative;z-index:2;
+}
+.masthead .seasonal-atmosphere:before,
+.masthead .seasonal-atmosphere:after{
+ content:"";position:absolute;inset:-45%;
+ pointer-events:none;
+ background-repeat:repeat;
+ animation:irmanSeasonDrift 24s linear infinite;
+}
+.masthead .seasonal-atmosphere:before{
+ background-size:125px 115px;
+}
+.masthead .seasonal-atmosphere:after{
+ background-size:190px 175px;
+ animation-duration:38s;
+ animation-direction:reverse;
+ opacity:.65;
+}
+body[data-season="winter"] .seasonal-atmosphere:before{
+ background-image:
+ radial-gradient(2px 2px at 20px 30px,#ffffffb8 98%,transparent),
+ radial-gradient(3px 3px at 85px 70px,#e5f4ffb0 98%,transparent),
+ radial-gradient(1.5px 1.5px at 55px 105px,#ffffffa8 98%,transparent);
+}
+body[data-season="winter"] .seasonal-atmosphere:after{
+ background-image:
+ radial-gradient(2px 2px at 45px 40px,#ffffffa0 98%,transparent),
+ radial-gradient(2.5px 2.5px at 145px 120px,#d8edff99 98%,transparent);
+}
+body[data-season="spring"] .seasonal-atmosphere:before{
+ background-image:
+ radial-gradient(3px 3px at 25px 35px,#d7f4c888 98%,transparent),
+ radial-gradient(2px 2px at 95px 80px,#f6d9e788 98%,transparent);
+}
+body[data-season="spring"] .seasonal-atmosphere:after{
+ background-image:radial-gradient(4px 4px at 65px 55px,#e4f3c477 98%,transparent);
+}
+body[data-season="summer"] .seasonal-atmosphere:before{
+ background-image:
+ radial-gradient(35px 35px at 35px 40px,#ffe3a51c 98%,transparent),
+ radial-gradient(3px 3px at 105px 90px,#ffe5b077 98%,transparent);
+}
+body[data-season="summer"] .seasonal-atmosphere:after{
+ background-image:radial-gradient(22px 22px at 130px 70px,#fff0c51c 98%,transparent);
+}
+body[data-season="autumn"] .seasonal-atmosphere:before{
+ background-image:
+ radial-gradient(3px 3px at 30px 45px,#e8b47799 98%,transparent),
+ radial-gradient(2px 2px at 100px 95px,#d98c5c99 98%,transparent);
+}
+body[data-season="autumn"] .seasonal-atmosphere:after{
+ background-image:radial-gradient(4px 4px at 145px 55px,#e8c18a77 98%,transparent);
+}
+@keyframes irmanSeasonDrift{
+ from{transform:translate3d(-2%, -2%,0)}
+ to{transform:translate3d(5%, 7%,0)}
+}
+@media(prefers-reduced-motion:reduce){
+ .masthead .seasonal-atmosphere:before,
+ .masthead .seasonal-atmosphere:after{animation:none}
+}
+
+/* IRMAN_NATURAL_SNOW_V1 */
+body[data-season="winter"] .masthead .seasonal-atmosphere{
+ opacity:.62;
+}
+body[data-season="winter"] .masthead .seasonal-atmosphere:before{
+ inset:-35% -15%;
+ background-image:
+  radial-gradient(1px 1px at 12px 25px,#ffffffb8 98%,transparent),
+  radial-gradient(1.5px 1.5px at 75px 90px,#ffffffa8 98%,transparent),
+  radial-gradient(1px 1px at 140px 45px,#eaf6ffb8 98%,transparent),
+  radial-gradient(2px 2px at 45px 145px,#ffffff99 98%,transparent),
+  radial-gradient(1px 1px at 110px 165px,#ffffffb0 98%,transparent);
+ background-size:180px 190px;
+ animation:irmanSnowFar 19s linear infinite;
+ opacity:.7;
+}
+body[data-season="winter"] .masthead .seasonal-atmosphere:after{
+ inset:-35% -18%;
+ background-image:
+  radial-gradient(2px 2px at 30px 55px,#ffffffc9 98%,transparent),
+  radial-gradient(3px 3px at 125px 115px,#edf7ffc0 98%,transparent),
+  radial-gradient(2px 2px at 80px 165px,#ffffffa8 98%,transparent),
+  radial-gradient(1.5px 1.5px at 165px 30px,#ffffffb8 98%,transparent);
+ background-size:230px 250px;
+ animation:irmanSnowNear 13s linear infinite;
+ opacity:.8;
+ filter:blur(.25px);
+}
+@keyframes irmanSnowFar{
+ from{background-position:0 -190px;transform:translateX(-1%)}
+ to{background-position:35px 190px;transform:translateX(2%)}
+}
+@keyframes irmanSnowNear{
+ 0%{background-position:0 -250px;transform:translateX(2%)}
+ 50%{transform:translateX(-1%)}
+ 100%{background-position:55px 250px;transform:translateX(2%)}
+}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 7 */
+
+.mast-buttons{position:relative!important}
+.irman-season-art{position:absolute;left:calc(100% + 9px);bottom:-17px;width:66px;height:66px;z-index:4;pointer-events:none;filter:drop-shadow(0 5px 5px #07142625)}
+.season-art{display:none;width:100%;height:100%;overflow:visible}
+body[data-season="spring"] .spring-art,body[data-season="summer"] .summer-art,body[data-season="autumn"] .autumn-art,body[data-season="winter"] .winter-art{display:block}
+.spring-flowers{transform-box:fill-box;transform-origin:center;animation:flowerBloom 3s ease-in-out infinite alternate}
+.spring-bird{animation:birdArrival 7s ease-in-out infinite}
+.sun-rays{transform-origin:50px 50px;animation:sunRotate 18s linear infinite}
+.fall-leaf{transform-box:fill-box;transform-origin:center;animation:leafFall 3.8s ease-in-out infinite}
+.leaf-two{animation-delay:1.2s}.leaf-three{animation-delay:2.4s}
+.snow-eyes{transform-box:fill-box;transform-origin:center;animation:snowBlink 4.5s infinite}
+.snow-carrot{transform-box:fill-box;transform-origin:10% 50%;animation:carrotMove 5s ease-in-out infinite}
+.snow-arm{transform-box:fill-box;transform-origin:85% 55%;animation:snowReach 5s ease-in-out infinite}
+@keyframes flowerBloom{from{opacity:.3;transform:scale(.5)}to{opacity:1;transform:scale(1)}}
+@keyframes birdArrival{0%,12%{transform:translate(95px,-18px)}35%,75%{transform:translate(58px,27px)}90%,100%{transform:translate(95px,-18px)}}
+@keyframes sunRotate{to{transform:rotate(360deg)}}
+@keyframes leafFall{0%,15%{transform:translate(0,0);opacity:0}25%{opacity:1}75%{transform:translate(13px,48px) rotate(170deg);opacity:1}100%{transform:translate(18px,58px) rotate(230deg);opacity:0}}
+@keyframes snowBlink{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.08)}}
+@keyframes carrotMove{0%,48%,58%{transform:translate(0,0)}64%{transform:translate(8px,8px) rotate(65deg)}72%{transform:translate(11px,17px) rotate(100deg)}82%,92%{transform:translate(0,0)}}
+@keyframes snowReach{0%,55%,88%,100%{transform:rotate(0)}65%,78%{transform:rotate(-32deg)}}
+@media(max-width:650px){.irman-season-art{width:57px;height:57px;left:calc(100% + 7px);bottom:-13px}}
+@media(max-width:390px){.irman-season-art{width:49px;height:49px;left:calc(100% + 5px);bottom:-10px}}
+@media(prefers-reduced-motion:reduce){.irman-season-art *{animation:none!important}}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 8 */
+
+#quickGlass{
+  position:fixed!important;
+  top:0;
+  left:0;
+  right:auto!important;
+  z-index:999999!important;
+  width:min(360px,calc(100vw - 24px))!important;
+  max-height:65vh!important;
+  overflow-y:auto!important;
+  background:linear-gradient(145deg,#fffefa,#eaf1fa)!important;
+  border:1px solid #d5dfeb!important;
+  border-radius:17px!important;
+  box-shadow:0 16px 40px #10243e45!important;
+}
+#quickGlass.open{
+  opacity:1!important;
+  visibility:visible!important;
+  pointer-events:auto!important;
+  transform:none!important;
+}
+#quickGlass button{
+  color:#20334c!important;
+  background:linear-gradient(145deg,#fff,#edf3fa)!important;
+  border:1px solid #dce5ef!important;
+  min-height:62px;
+}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 9 */
+
+.winter-art .snow-mouth{
+ stroke:#493b3b;
+ stroke-width:2.3;
+ stroke-linecap:round;
+ filter:drop-shadow(0 1px 1px #fff);
+}
+.winter-art .snow-eyes{
+ filter:drop-shadow(0 1px 1px #fff);
+}
+.winter-art{
+ overflow:visible;
+}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 10 */
+
+.masthead{
+  position:relative!important;
+}
+.masthead .mast-brand{
+  position:absolute!important;
+  left:50%!important;
+  top:50%!important;
+  transform:translate(-50%,-50%)!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:0!important;
+  width:max-content!important;
+  max-width:55%!important;
+  text-align:center!important;
+  z-index:3!important;
+}
+.masthead .mast-brand #mastLogoButton{
+  display:none!important;
+}
+.masthead .mast-brand > div{
+  min-width:0!important;
+  text-align:center!important;
+}
+.masthead .mast-title,
+.masthead #mastBuildingName{
+  font-size:32px!important;
+  font-weight:900!important;
+  line-height:1.5!important;
+  text-align:center!important;
+  white-space:nowrap!important;
+  overflow:visible!important;
+  text-overflow:clip!important;
+}
+.masthead .mast-sub{
+  display:block!important;
+  font-size:17px!important;
+  font-weight:700!important;
+  line-height:1.8!important;
+  text-align:center!important;
+  margin-top:0!important;
+}
+.masthead .mast-page{
+  font-size:15px!important;
+  font-weight:700!important;
+  line-height:1.8!important;
+  text-align:center!important;
+  margin-top:1px!important;
+}
+@media(max-width:650px){
+ .masthead .mast-brand{
+  max-width:58%!important;
+ }
+ .masthead .mast-title,
+ .masthead #mastBuildingName{
+  font-size:24px!important;
+ }
+ .masthead .mast-sub{font-size:13px!important}
+ .masthead .mast-page{font-size:12px!important}
+}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 11 */
+
+.masthead{
+  position:relative!important;
+}
+.masthead .mast-brand{
+  position:absolute!important;
+  left:50%!important;
+  top:50%!important;
+  transform:translate(-50%,-50%)!important;
+  width:max-content!important;
+  max-width:55%!important;
+  z-index:3!important;
+}
+.masthead .mast-brand #mastLogoButton{
+  display:block!important;
+  position:absolute!important;
+  right:calc(100% + 24px)!important;
+  top:50%!important;
+  transform:translateY(-50%)!important;
+}
+.masthead .mast-actions{
+  position:absolute!important;
+  left:18px!important;
+  right:auto!important;
+  top:50%!important;
+  transform:translateY(-50%)!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  gap:5px!important;
+  z-index:5!important;
+}
+.masthead .mast-buttons{
+  position:relative!important;
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  gap:9px!important;
+}
+.masthead #irmanSeasonArt{
+  position:absolute!important;
+  left:calc(100% + 8px)!important;
+  right:auto!important;
+  top:50%!important;
+  bottom:auto!important;
+  transform:translateY(-50%)!important;
+  width:66px!important;
+  height:66px!important;
+  z-index:6!important;
+}
+@media(max-width:650px){
+ .masthead .mast-actions{left:10px!important}
+ .masthead .mast-brand{max-width:55%!important}
+ .masthead #irmanSeasonArt{
+   width:53px!important;height:53px!important;
+   left:calc(100% + 5px)!important;
+ }
+ .masthead .mast-brand #mastLogoButton{
+   right:calc(100% + 10px)!important;
+ }
+}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 12 */
+
+.masthead .mast-brand #mastLogoButton{
+  position:absolute!important;
+  right:18px!important;
+  left:auto!important;
+  top:50%!important;
+  transform:translateY(-50%)!important;
+  width:104px!important;
+  height:104px!important;
+  min-width:104px!important;
+  flex:0 0 104px!important;
+  border-radius:25px!important;
+  z-index:8!important;
+}
+.masthead .mast-brand{
+  overflow:visible!important;
+}
+@media(max-width:650px){
+ .masthead .mast-brand #mastLogoButton{
+   width:78px!important;
+   height:78px!important;
+   min-width:78px!important;
+   flex-basis:78px!important;
+   right:8px!important;
+ }
+}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 13 */
+
+.masthead{
+  position:relative!important;
+}
+.masthead .mast-brand{
+  position:absolute!important;
+  inset:50% 0 auto 0!important;
+  transform:translateY(-50%)!important;
+  width:100%!important;
+  max-width:none!important;
+  pointer-events:none!important;
+}
+.masthead .mast-brand #mastLogoButton{
+  position:absolute!important;
+  right:10px!important;
+  left:auto!important;
+  top:50%!important;
+  transform:translateY(-50%)!important;
+  width:70px!important;
+  height:70px!important;
+  min-width:70px!important;
+  pointer-events:auto!important;
+  z-index:20!important;
+}
+@media(max-width:650px){
+ .masthead .mast-brand #mastLogoButton{
+  width:54px!important;
+  height:54px!important;
+  min-width:54px!important;
+ }
+}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 14 */
+
+.masthead .mast-brand #mastLogoButton{
+  border-radius:50%!important;
+  overflow:hidden!important;
+  border:2px solid #d9bd7a!important;
+  box-shadow:0 6px 16px #07142666,inset 0 2px 4px #ffffffaa!important;
+}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 15 */
+
+.masthead .mast-actions{
+  left:10px!important;
+  right:auto!important;
+}
+.masthead .mast-buttons{
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  gap:9px!important;
+}
+.masthead #quickToggle{
+  position:relative!important;
+  left:auto!important;
+  right:auto!important;
+  transform:none!important;
+  order:2!important;
+  z-index:10!important;
+}
+.masthead #menuBtn{
+  position:relative!important;
+  order:1!important;
+  z-index:10!important;
+}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 16 */
+
+/* آیکون سه‌بعدی کارت‌های داشبورد */
+.stats .stat{
+  position:relative!important;
+  overflow:hidden!important;
+}
+.stats .stat::before{
+  content:"✦"!important;
+  position:absolute!important;
+  top:9px!important;
+  left:13px!important;
+  font-size:17px!important;
+  color:#d9b66d!important;
+  opacity:.75!important;
+  text-shadow:0 2px 4px #0005!important;
+  pointer-events:none!important;
+}
+.stats .stat::after{
+  content:""!important;
+  position:absolute!important;
+  top:12px!important;
+  right:12px!important;
+  width:9px!important;
+  height:9px!important;
+  border-radius:50%!important;
+  background:linear-gradient(145deg,#fff,#d5b66e 55%,#8c6a32)!important;
+  box-shadow:0 2px 5px #0004, inset 0 1px 2px #fff!important;
+  pointer-events:none!important;
+}
+.stats .stat .label,
+.stats .stat .value{
+  position:relative!important;
+  z-index:1!important;
+  transform:translateY(-10px)!important;
+}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 17 */
+
+.irman-card{
+  position:relative!important;
+  isolation:isolate!important;
+  overflow:hidden!important;
+}
+.irman-card:before{
+  position:absolute!important;
+  z-index:0!important;
+  content:""!important;
+  display:grid!important;
+  place-items:center!important;
+  right:5px!important;
+  bottom:-13px!important;
+  width:90px!important;
+  height:90px!important;
+  font-size:72px!important;
+  line-height:1!important;
+  opacity:.34!important;
+  filter:blur(.3px) drop-shadow(3px 5px 5px #17294455)!important;
+  transform:translateY(-10px) rotate(-12deg)!important;
+  pointer-events:none!important;
+}
+.irman-card.irman-income:before{content:"💰"!important}
+.irman-card.irman-expense:before{content:"🛒"!important}
+.irman-card.irman-cash:before{content:"🏦"!important}
+.irman-card.irman-reserve:before{content:"🪙"!important}
+.irman-card>*{
+  position:relative!important;
+  z-index:1!important;
+}
+@media(max-width:560px){
+  .irman-card:before{
+    width:65px!important;
+    height:65px!important;
+    font-size:52px!important;
+    right:0!important;
+    bottom:-10px!important;
+  }
+}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 18 */
+
+.irman-card .irman-icon{display:none!important}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 19 */
+
+.irman-card .irman-label{
+  font-size:13px!important;
+  font-weight:900!important;
+}
+.irman-card .irman-value{
+  font-size:clamp(14px,1.6vw,20px)!important;
+  font-weight:900!important;
+  margin:8px 0 5px!important;
+}
+.irman-card .irman-note{
+  font-size:10px!important;
+  font-weight:600!important;
+}
+@media(max-width:560px){
+  .irman-card .irman-label{font-size:10px!important}
+  .irman-card .irman-value{font-size:11px!important}
+  .irman-card .irman-note{font-size:8px!important}
+}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 20 */
+
+body[data-season="spring"]:not([data-mode="dark"]) {
+ background-image:
+  radial-gradient(ellipse at 12% 18%,rgba(143,190,145,.13),transparent 32%),
+  radial-gradient(circle at 88% 72%,rgba(219,180,123,.10),transparent 24%),
+  radial-gradient(ellipse at 85% -10%,#fff 0,transparent 42%),
+  linear-gradient(135deg,#f4f6fa,#e9edf4);
+}
+body[data-season="summer"]:not([data-mode="dark"]) {
+ background-image:
+  radial-gradient(ellipse at 90% 12%,rgba(91,177,218,.14),transparent 34%),
+  radial-gradient(circle at 8% 78%,rgba(105,205,190,.11),transparent 27%),
+  radial-gradient(ellipse at 85% -10%,#fff 0,transparent 42%),
+  linear-gradient(135deg,#f4f6fa,#e9edf4);
+}
+body[data-season="autumn"]:not([data-mode="dark"]) {
+ background-image:
+  radial-gradient(ellipse at 10% 16%,rgba(202,145,79,.14),transparent 32%),
+  radial-gradient(circle at 90% 78%,rgba(177,111,67,.10),transparent 27%),
+  radial-gradient(ellipse at 85% -10%,#fff 0,transparent 42%),
+  linear-gradient(135deg,#f4f6fa,#e9edf4);
+}
+body[data-season="winter"]:not([data-mode="dark"]) {
+ background-image:
+  radial-gradient(ellipse at 12% 15%,rgba(112,164,205,.15),transparent 34%),
+  radial-gradient(circle at 90% 76%,rgba(169,195,220,.13),transparent 28%),
+  radial-gradient(ellipse at 85% -10%,#fff 0,transparent 42%),
+  linear-gradient(135deg,#f4f6fa,#e9edf4);
+}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 21 */
+
+.irman-debt-dashboard{
+ direction:rtl;
+ margin:18px 0 28px;
+ color:var(--ink);
+}
+.irman-debt-head{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:12px;
+ margin:0 2px 13px;
+}
+.irman-debt-head h3{
+ margin:0 0 5px;
+ font-size:15px;
+ font-weight:900;
+}
+.irman-debt-head p{
+ margin:0;
+ color:var(--muted);
+ font-size:10px;
+}
+.irman-debt-count{
+ padding:6px 12px;
+ border-radius:20px;
+ background:#d9b66d20;
+ color:#98733b;
+ font-size:10px;
+ font-weight:800;
+}
+.irman-collection-card{
+ position:relative;
+ isolation:isolate;
+ overflow:hidden;
+ padding:14px 20px 9px;
+ margin-bottom:15px;
+ border:1px solid #ffffffb8;
+ border-radius:19px;
+ background:linear-gradient(135deg,#ffffffc9,#edf2f8b8);
+ box-shadow:0 10px 24px #17294413,inset 0 2px 3px #fff;
+ backdrop-filter:blur(17px);
+ -webkit-backdrop-filter:blur(17px);
+}
+.irman-collection-card:before{
+ content:"📊";
+ position:absolute;
+ z-index:0;
+ left:20px;
+ bottom:-22px;
+ font-size:83px;
+ opacity:.24;
+ filter:blur(.5px) drop-shadow(3px 6px 5px #17294455);
+ transform:rotate(-12deg);
+ pointer-events:none;
+}
+.irman-collection-card:after{
+ content:"💰";
+ position:absolute;
+ z-index:0;
+ right:20px;
+ bottom:-18px;
+ font-size:70px;
+ opacity:.19;
+ filter:blur(.6px) drop-shadow(3px 5px 5px #17294455);
+ transform:rotate(10deg);
+ pointer-events:none;
+}
+.irman-collection-metrics{
+ position:relative;
+ z-index:1;
+ display:grid;
+ grid-template-columns:1fr 1fr 1fr;
+ gap:10px;
+}
+.irman-collection-metrics>div{
+ display:flex;
+ flex-direction:column;
+ gap:8px;
+}
+.irman-collection-metrics small{
+ color:var(--muted);
+ font-size:10px;
+ font-weight:700;
+}
+.irman-collection-metrics strong{
+ font-size:19px;
+ font-weight:900;
+ color:var(--ink);
+}
+.irman-collection-percent{
+ text-align:center;
+ align-items:center;
+}
+.irman-collection-percent strong{
+ color:#299875;
+ font-size:23px;
+}
+.irman-collection-track{
+ position:relative;
+ z-index:1;
+ height:11px;
+ margin:17px 0 10px;
+ overflow:hidden;
+ border:1px solid #ffffffc9;
+ border-radius:20px;
+ background:#263b5b18;
+ box-shadow:inset 0 2px 5px #17294418,0 1px 2px #fff;
+}
+.irman-collection-track span{
+ display:block;
+ width:0%;
+ height:100%;
+ border-radius:20px;
+ background:linear-gradient(90deg,#65bd9b,#259b72);
+ box-shadow:0 0 10px #35a77a55,inset 0 1px 2px #ffffffaa;
+ transition:width .8s ease;
+}
+.irman-collection-foot{
+ position:relative;
+ z-index:1;
+ color:var(--muted);
+ font-size:9px;
+ text-align:center;
+}
+.irman-debt-list{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:9px;
+}
+.irman-debt-row{
+ position:relative;
+ isolation:isolate;
+ overflow:hidden;
+ min-width:0;
+ min-height:43px;
+ display:grid;
+ grid-template-columns:65px minmax(0,1fr) auto auto;
+ align-items:center;
+ gap:10px;
+ padding:4px 12px;
+ border:1px solid #ffffffa8;
+ border-radius:12px;
+ background:linear-gradient(125deg,#ffffffb8,#e8eef6a8);
+ box-shadow:0 4px 12px #17294412,inset 0 1px 2px #ffffffd9;
+ backdrop-filter:blur(13px);
+ -webkit-backdrop-filter:blur(13px);
+ transition:transform .2s ease,box-shadow .2s ease;
+}
+.irman-debt-row:hover{
+ transform:translateY(-1px);
+ box-shadow:0 7px 16px #17294418,inset 0 1px 2px #ffffffd9;
+}
+.irman-debt-unit{
+ color:#a17b42;
+ font-size:10px;
+ font-weight:900;
+ white-space:nowrap;
+}
+.irman-debt-name{
+ overflow:hidden;
+ color:var(--ink);
+ font-size:11px;
+ font-weight:700;
+ text-overflow:ellipsis;
+ white-space:nowrap;
+}
+.irman-debt-amount{
+ color:var(--ink);
+ font-size:10px;
+ font-weight:800;
+ white-space:nowrap;
+}
+.irman-debt-status{
+ padding:4px 9px;
+ border:1px solid #d9a94a35;
+ border-radius:20px;
+ background:#d9a94a18;
+ color:#98733b;
+ font-size:9px;
+ font-weight:800;
+ white-space:nowrap;
+}
+.irman-debt-empty{
+ grid-column:1/-1;
+ padding:22px;
+ text-align:center;
+ color:var(--muted);
+ font-size:11px;
+}
+body[data-mode="dark"] .irman-collection-card,
+body[data-mode="dark"] .irman-debt-row{
+ background:linear-gradient(140deg,#26374dcc,#1c293dcc);
+ border-color:#ffffff20;
+}
+body[data-mode="dark"] .irman-debt-name,
+body[data-mode="dark"] .irman-debt-amount,
+body[data-mode="dark"] .irman-collection-metrics strong{
+ color:#e5eaf2;
+}
+@media(max-width:700px){
+ .irman-debt-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .irman-collection-card{padding:10px 12px}
+ .irman-collection-metrics strong{font-size:15px}
+ .irman-debt-row{min-height:39px}
+}
+
+/* IRMAN_UNIT_ACTION_BUTTONS_V1 */
+.tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:5px!important;
+  flex-wrap:nowrap;
+}
+.tablewrap td:last-child .btn{
+  padding:7px 10px;
+  min-height:30px;
+  font-size:11px;
+  border-radius:9px;
+  font-weight:700;
+  white-space:nowrap;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.tablewrap td:last-child .btn.light{
+  box-shadow:0 3px 7px #182b4820,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn.danger{
+  background:linear-gradient(145deg,#fff1f1,#f4dfe1);
+  color:#b63843;
+  border:1px solid #edc9cd;
+  box-shadow:0 3px 7px #a8323c24,inset 0 1px #fff;
+}
+.tablewrap td:last-child .btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 11px #182b4830;
+}
+@media(max-width:650px){
+  .tablewrap td:last-child > div[style*="justify-content:flex-end"]{
+    gap:5px!important;
+  }
+  .tablewrap td:last-child .btn{
+    padding:6px 8px;
+    min-height:28px;
+    font-size:10px;
+  }
+}
+
+/* IRMAN MOBILE UNIT ACTION MENU */
+.unit-actions-desktop{display:flex;justify-content:flex-end;gap:5px}
+.unit-actions-mobile{display:none;position:relative}
+.unit-actions-mobile summary{list-style:none;cursor:pointer;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#263b5c,#101c31);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #101c3130}
+.unit-actions-mobile summary::-webkit-details-marker{display:none}
+.unit-actions-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:30;min-width:135px;padding:6px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:0 12px 28px #101c3130;display:grid;gap:4px}
+.unit-actions-menu button{border:0;background:#f5f7fa;color:var(--ink);border-radius:8px;padding:11px 13px;text-align:right;font:inherit;font-size:12px;cursor:pointer}
+.unit-actions-menu button.delete{background:#fff0f1;color:#b63843}
+@media(max-width:650px){.unit-actions-desktop{display:none}.unit-actions-mobile{display:block}}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 22 */
+
+@media(max-width:950px){
+ .sidebar #irmanSeasonArt{
+  position:relative!important;
+  inset:auto!important;
+  transform:none!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  flex:0 0 188px!important;
+  width:100%!important;
+  height:188px!important;
+  margin:auto 0 8px!important;
+  border-radius:20px;
+  overflow:hidden;
+  background:
+   radial-gradient(ellipse at 50% 80%,#dceeff25,transparent 65%),
+   radial-gradient(2px 2px at 15% 20%,#fff 98%,transparent),
+   radial-gradient(2px 2px at 80% 35%,#fff 98%,transparent),
+   radial-gradient(1.5px 1.5px at 65% 75%,#fff 98%,transparent),
+   linear-gradient(180deg,#ffffff08,#ffffff02);
+  background-size:auto,90px 100px,120px 130px,75px 90px,auto;
+  animation:irmanDrawerSnow 12s linear infinite;
+  filter:drop-shadow(0 8px 10px #0003);
+  z-index:2;
+ }
+ .sidebar #irmanSeasonArt .season-art{
+  width:150px!important;
+  height:150px!important;
+  overflow:visible!important;
+  filter:drop-shadow(0 5px 5px #07142655);
+ }
+ .sidebar #irmanSeasonArt:before{
+  content:"";
+  position:absolute;
+  z-index:3;
+  left:calc(50% + 62px);
+  top:25px;
+  width:2px;
+  height:65px;
+  border-radius:3px;
+  background:linear-gradient(90deg,#9c7545,#f4d8a2,#79552f);
+ }
+ .sidebar #irmanSeasonArt:after{
+  content:"";
+  position:absolute;
+  z-index:4;
+  left:calc(50% + 63px);
+  top:27px;
+  width:32px;
+  height:20px;
+  border-radius:2px 5px 5px 2px;
+  transform-origin:left center;
+  background:linear-gradient(90deg,#fff 0 33%,#26945a 33% 66%,#d94a4a 66%);
+  box-shadow:0 2px 5px #0004;
+  animation:irmanFlagWave 2.8s ease-in-out infinite;
+ }
+}
+@keyframes irmanDrawerSnow{
+ from{background-position:0 0,0 -100px,0 -130px,0 -90px,0 0}
+ to{background-position:0 0,20px 100px,-15px 130px,12px 90px,0 0}
+}
+@keyframes irmanFlagWave{
+ 0%,100%{transform:perspective(40px) rotateY(-12deg) skewY(-3deg)}
+ 50%{transform:perspective(40px) rotateY(15deg) skewY(4deg)}
+}
+@media(prefers-reduced-motion:reduce){
+ .sidebar #irmanSeasonArt{animation:none!important}
+ .sidebar #irmanSeasonArt:after{animation:none!important}
+}
+
+/* IRMAN CSS BLOCK 23 */
+
+@media(max-width:950px){
+ .sidebar{
+  overflow:hidden!important;
+  overscroll-behavior:none!important;
+  background:linear-gradient(155deg,#203451,#101b2f 62%,#0a1425)!important;
+ }
+ .sidebar:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  opacity:.75;
+  background:
+   radial-gradient(2px 2px at 12% 18%,#fff 98%,transparent),
+   radial-gradient(2px 2px at 78% 32%,#fff 98%,transparent),
+   radial-gradient(1.5px 1.5px at 42% 65%,#fff 98%,transparent),
+   radial-gradient(2px 2px at 88% 82%,#fff 98%,transparent);
+  background-size:130px 150px,170px 190px,110px 130px,190px 210px;
+  opacity:0;
+ }
+ body[data-season="winter"] .sidebar:before{
+  opacity:.48;
+  animation:irmanFullMenuSnow 13s linear infinite;
+ }
+ body[data-season="spring"] .sidebar{
+  background:
+   radial-gradient(ellipse at 50% 75%,#75b98a30,transparent 58%),
+   linear-gradient(155deg,#203d43,#142b35 62%,#0a1929)!important;
+ }
+ body[data-season="summer"] .sidebar{
+  background:
+   radial-gradient(ellipse at 75% 30%,#f4c35a30,transparent 48%),
+   linear-gradient(155deg,#29445a,#172c43 62%,#0a1929)!important;
+ }
+ body[data-season="autumn"] .sidebar{
+  background:
+   radial-gradient(ellipse at 50% 75%,#d88b4930,transparent 55%),
+   linear-gradient(155deg,#493a36,#292b35 62%,#101a2b)!important;
+ }
+ .sidebar:after{z-index:0!important}
+ .sidebar .brand,.sidebar .nav,.sidebar .side-bottom{
+  position:relative!important;
+  z-index:3!important;
+ }
+ .sidebar .nav{gap:6px!important}
+ .sidebar .nav button{padding:11px 12px!important}
+ .sidebar .side-bottom{margin-top:auto!important}
+ .sidebar #irmanSeasonArt{
+  position:absolute!important;
+  left:50%!important;
+  right:auto!important;
+  top:auto!important;
+  bottom:48px!important;
+  transform:translateX(-50%)!important;
+  width:245px!important;
+  height:245px!important;
+  display:block!important;
+  z-index:1!important;
+  opacity:.25;
+  pointer-events:none!important;
+  filter:drop-shadow(0 8px 18px #0005)!important;
+  background:none!important;
+  border:0!important;
+  animation:none!important;
+ }
+ .sidebar #irmanSeasonArt .season-art{
+  width:100%!important;
+  height:100%!important;
+  overflow:visible!important;
+  filter:drop-shadow(0 5px 9px #07142666);
+ }
+ .sidebar #irmanSeasonArt:before{z-index:2}
+ .sidebar #irmanSeasonArt:after{z-index:2}
+}
+@keyframes irmanFullMenuSnow{
+ from{background-position:0 -180px,0 -220px,0 -130px,0 -250px}
+ to{background-position:25px 100vh,-20px 100vh,18px 100vh,-12px 100vh}
+}
+@media(prefers-reduced-motion:reduce){
+ .sidebar:before{animation:none!important}
+}
+
+/* IRMAN CSS BLOCK 24 */
+
+@media(max-width:950px){
+ .sidebar #irmanSeasonArt:before,
+ .sidebar #irmanSeasonArt:after{
+  content:none!important;
+  display:none!important;
+ }
+ .sidebar #irmanSeasonArt .snow-arm{
+  stroke:#80532f!important;
+  stroke-width:2.7!important;
+  stroke-linecap:round!important;
+  stroke-linejoin:round!important;
+ }
+}
+
+/* IRMAN CSS BLOCK 25 */
+
+@keyframes irmanCarrotUnified{
+ 0%,48%,52%{transform:translate(0,0) rotate(0)}
+ 62%{transform:translate(8px,8px) rotate(65deg)}
+ 72%,78%{transform:translate(11px,17px) rotate(100deg)}
+ 86%{transform:translate(7px,10px) rotate(55deg)}
+ 94%,100%{transform:translate(0,0) rotate(0)}
+}
+@keyframes irmanLeftHandUnified{
+ 0%,52%,90%,100%{transform:rotate(0)}
+ 64%,80%{transform:rotate(38deg)}
+}
+@keyframes irmanRightHandUnified{
+ 0%,52%,90%,100%{transform:rotate(0)}
+ 64%,80%{transform:rotate(-38deg)}
+}
+@keyframes irmanSmileUnified{
+ 0%,54%,94%,100%{opacity:1}
+ 60%,90%{opacity:0}
+}
+@keyframes irmanSurpriseUnified{
+ 0%,54%,94%,100%{opacity:0}
+ 60%,90%{opacity:1}
+}
+@media(max-width:950px){
+ .sidebar #irmanSeasonArt{
+  opacity:.48!important;
+  filter:drop-shadow(0 10px 18px #0008)!important;
+ }
+ .sidebar #irmanSeasonArt .winter-art{
+  filter:drop-shadow(0 5px 8px #07142688)!important;
+ }
+ .sidebar #irmanSeasonArt circle[fill="url(#snowBody3D)"],
+ .sidebar #irmanSeasonArt circle[fill="url(#snowHead3D)"]{
+  stroke:#9eb9cd!important;
+  stroke-width:1.8!important;
+  filter:drop-shadow(1px 3px 3px #344c6255);
+ }
+ .sidebar #irmanSeasonArt .snow-carrot{
+  animation:irmanCarrotUnified 5s ease-in-out infinite!important;
+  transform-box:fill-box;
+  transform-origin:10% 50%;
+ }
+ .sidebar #irmanSeasonArt .snow-arm-left,
+ .sidebar #irmanSeasonArt .snow-arm-right{
+  stroke:#80532f!important;
+  stroke-width:3.5!important;
+  stroke-linecap:round!important;
+  stroke-linejoin:round!important;
+  transform-box:fill-box;
+ }
+ .sidebar #irmanSeasonArt .snow-arm-left{
+  transform-origin:100% 100%;
+  animation:irmanLeftHandUnified 5s ease-in-out infinite!important;
+ }
+ .sidebar #irmanSeasonArt .snow-arm-right{
+  transform-origin:0% 100%;
+  animation:irmanRightHandUnified 5s ease-in-out infinite!important;
+ }
+ .sidebar #irmanSeasonArt .snow-mouth{
+  stroke:#493b3b!important;
+  stroke-width:3.2!important;
+  stroke-linecap:round!important;
+  filter:drop-shadow(0 1px 1px #fff)!important;
+  animation:irmanSmileUnified 5s ease-in-out infinite!important;
+ }
+ .sidebar #irmanSeasonArt .snow-surprise{
+  opacity:0;
+  transform-box:fill-box;
+  transform-origin:center;
+  transform:scale(1.25);
+  filter:drop-shadow(0 1px 1px #fff8);
+  animation:irmanSurpriseUnified 5s ease-in-out infinite!important;
+ }
+ .sidebar #irmanSeasonArt .snow-surprise-glint,
+ .sidebar #irmanSeasonArt .snow-sad-brows{
+  opacity:0;
+  filter:drop-shadow(0 1px 1px #fff9);
+  animation:irmanSurpriseUnified 5s ease-in-out infinite!important;
+ }
+}
+@media(prefers-reduced-motion:reduce){
+ .sidebar #irmanSeasonArt .snow-carrot,
+ .sidebar #irmanSeasonArt .snow-arm-left,
+ .sidebar #irmanSeasonArt .snow-arm-right,
+ .sidebar #irmanSeasonArt .snow-mouth,
+ .sidebar #irmanSeasonArt .snow-surprise,
+ .sidebar #irmanSeasonArt .snow-surprise-glint,
+ .sidebar #irmanSeasonArt .snow-sad-brows{
+  animation:none!important;
+ }
+ .sidebar #irmanSeasonArt .snow-mouth{opacity:1!important}
+ .sidebar #irmanSeasonArt .snow-surprise,
+ .sidebar #irmanSeasonArt .snow-surprise-glint,
+ .sidebar #irmanSeasonArt .snow-sad-brows{opacity:0!important}
+}
+
+/* IRMAN CSS BLOCK 26 */
+
+/* اندازه مشترک چهار شخصیت؛ بدون تغییر ابعاد قاب فعلی */
+#irmanSeasonArt .season-art{
+ width:100%;
+ height:100%;
+ overflow:visible;
+}
+
+/* بهار */
+#irmanSeasonArt .spring-flowers{
+ transform-box:fill-box;
+ transform-origin:center;
+ animation:flowerBloom 3s ease-in-out infinite alternate;
+}
+#irmanSeasonArt .spring-bird{
+ animation:birdArrival 7s ease-in-out infinite;
+}
+
+/* تابستان */
+#irmanSeasonArt .sun-rays{
+ transform-box:view-box;
+ transform-origin:50px 50px;
+ animation:sunRotate 18s linear infinite;
+}
+
+/* پاییز */
+#irmanSeasonArt .fall-leaf{
+ transform-box:fill-box;
+ transform-origin:center;
+ animation:leafFall 3.8s ease-in-out infinite;
+}
+#irmanSeasonArt .leaf-two{animation-delay:1.2s}
+#irmanSeasonArt .leaf-three{animation-delay:2.4s}
+
+/* زمستان؛ اجرای قابلیت‌های کامل آدم‌برفی در موبایل و دسکتاپ */
+body[data-season="winter"] .sidebar #irmanSeasonArt .snow-carrot,
+body[data-season="winter"] .masthead #irmanSeasonArt .snow-carrot{
+ transform-box:fill-box;
+ transform-origin:10% 50%;
+ animation:irmanCarrotUnified 5s ease-in-out infinite!important;
+}
+body[data-season="winter"] .sidebar #irmanSeasonArt .snow-arm-left,
+body[data-season="winter"] .masthead #irmanSeasonArt .snow-arm-left{
+ transform-box:fill-box;
+ transform-origin:100% 100%;
+ animation:irmanLeftHandUnified 5s ease-in-out infinite!important;
+}
+body[data-season="winter"] .sidebar #irmanSeasonArt .snow-arm-right,
+body[data-season="winter"] .masthead #irmanSeasonArt .snow-arm-right{
+ transform-box:fill-box;
+ transform-origin:0% 100%;
+ animation:irmanRightHandUnified 5s ease-in-out infinite!important;
+}
+body[data-season="winter"] .sidebar #irmanSeasonArt .snow-mouth,
+body[data-season="winter"] .masthead #irmanSeasonArt .snow-mouth{
+ animation:irmanSmileUnified 5s ease-in-out infinite!important;
+}
+body[data-season="winter"] .sidebar #irmanSeasonArt .snow-surprise,
+body[data-season="winter"] .sidebar #irmanSeasonArt .snow-surprise-glint,
+body[data-season="winter"] .sidebar #irmanSeasonArt .snow-sad-brows,
+body[data-season="winter"] .masthead #irmanSeasonArt .snow-surprise,
+body[data-season="winter"] .masthead #irmanSeasonArt .snow-surprise-glint,
+body[data-season="winter"] .masthead #irmanSeasonArt .snow-sad-brows{
+ animation:irmanSurpriseUnified 5s ease-in-out infinite!important;
+}
+body[data-season="winter"] #irmanSeasonArt .snow-eyes{
+ transform-box:fill-box;
+ transform-origin:center;
+ animation:snowBlink 4.5s infinite;
+}
+
+/* احترام به تنظیمات کاهش حرکت */
+@media(prefers-reduced-motion:reduce){
+ #irmanSeasonArt *{
+  animation:none!important;
+ }
+ #irmanSeasonArt .snow-mouth{opacity:1!important}
+ #irmanSeasonArt .snow-surprise,
+ #irmanSeasonArt .snow-surprise-glint,
+ #irmanSeasonArt .snow-sad-brows{opacity:0!important}
+}
+
+/* IRMAN CSS BLOCK 27 */
+
+/* انیمیشن مستقل چهار فصل؛ موبایل و دسکتاپ */
+#irmanSeasonArt .spring-flowers{
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:irmanSpringFlowersV8 3.2s ease-in-out infinite;
+}
+#irmanSeasonArt .spring-bird{
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:irmanSpringBirdV8 4s ease-in-out infinite;
+}
+#irmanSeasonArt .sun-rays{
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:irmanSummerSunV8 18s linear infinite;
+}
+#irmanSeasonArt .fall-leaf{
+  transform-box:fill-box;
+  transform-origin:center;
+}
+#irmanSeasonArt .leaf-one{
+  animation:irmanFallOneV8 3.8s ease-in-out infinite;
+}
+#irmanSeasonArt .leaf-two{
+  animation:irmanFallTwoV8 4.5s ease-in-out infinite;
+}
+#irmanSeasonArt .leaf-three{
+  animation:irmanFallThreeV8 3.4s ease-in-out infinite;
+}
+#irmanSeasonArt .snow-carrot{
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:irmanWinterCarrotV8 5s ease-in-out infinite;
+}
+#irmanSeasonArt .snow-arm-left{
+  transform-box:fill-box;
+  transform-origin:100% 50%;
+  animation:irmanWinterLeftV8 3s ease-in-out infinite;
+}
+#irmanSeasonArt .snow-arm-right{
+  transform-box:fill-box;
+  transform-origin:0% 50%;
+  animation:irmanWinterRightV8 3s ease-in-out infinite;
+}
+#irmanSeasonArt .snow-mouth{
+  animation:irmanWinterSmileV8 5s ease-in-out infinite;
+}
+#irmanSeasonArt .snow-surprise{
+  animation:irmanWinterSurpriseV8 5s ease-in-out infinite;
+}
+
+@keyframes irmanSpringFlowersV8{
+  0%,100%{transform:scale(1) rotate(0)}
+  50%{transform:scale(1.09) rotate(3deg)}
+}
+@keyframes irmanSpringBirdV8{
+  0%,100%{transform:translate(0,0) rotate(0)}
+  50%{transform:translate(-3px,-5px) rotate(-7deg)}
+}
+@keyframes irmanSummerSunV8{
+  from{transform:rotate(0)}
+  to{transform:rotate(360deg)}
+}
+@keyframes irmanFallOneV8{
+  0%,100%{transform:translate(0,0) rotate(0)}
+  50%{transform:translate(3px,7px) rotate(18deg)}
+}
+@keyframes irmanFallTwoV8{
+  0%,100%{transform:translate(0,0) rotate(0)}
+  50%{transform:translate(-4px,9px) rotate(-22deg)}
+}
+@keyframes irmanFallThreeV8{
+  0%,100%{transform:translate(0,0) rotate(0)}
+  50%{transform:translate(2px,6px) rotate(15deg)}
+}
+@keyframes irmanWinterCarrotV8{
+  0%,35%,100%{transform:translateY(0) rotate(0)}
+  48%{transform:translateY(8px) rotate(35deg)}
+  62%{transform:translateY(0) rotate(0)}
+}
+@keyframes irmanWinterLeftV8{
+  0%,100%{transform:rotate(0)}
+  50%{transform:rotate(-13deg)}
+}
+@keyframes irmanWinterRightV8{
+  0%,100%{transform:rotate(0)}
+  50%{transform:rotate(13deg)}
+}
+@keyframes irmanWinterSmileV8{
+  0%,65%,100%{opacity:1}
+  75%,90%{opacity:0}
+}
+@keyframes irmanWinterSurpriseV8{
+  0%,65%,100%{opacity:0}
+  75%,90%{opacity:1}
+}
+@media(prefers-reduced-motion:reduce){
+  #irmanSeasonArt *{animation:none!important}
+}
+
+/* IRMAN CSS BLOCK 28 */
+
+/* هماهنگی رنگ نوار کناری با تم تنظیمات */
+body[data-theme="classic"] {
+ --irman-sidebar-base:linear-gradient(145deg,#53677d,#26364b 65%,#182638);
+}
+body[data-theme="luxury"] {
+ --irman-sidebar-base:linear-gradient(145deg,#85653b,#493521 58%,#241c18);
+}
+body[data-theme="nature"] {
+ --irman-sidebar-base:linear-gradient(145deg,#39775a,#183d32 62%,#10271f);
+}
+body[data-theme="ocean"] {
+ --irman-sidebar-base:linear-gradient(145deg,#287a91,#102f4c 62%,#091d32);
+}
+body:not([data-theme]),
+body[data-theme="default"] {
+ --irman-sidebar-base:linear-gradient(155deg,#203451,#101b2f 62%,#0a1425);
+}
+
+/* تغییر خودکار رنگ فصلی */
+body[data-season="spring"] {--irman-season-glow:#75c99538}
+body[data-season="summer"] {--irman-season-glow:#f4c35a42}
+body[data-season="autumn"] {--irman-season-glow:#d88b4942}
+body[data-season="winter"] {--irman-season-glow:#80b9e642}
+
+.sidebar {
+ background:
+  radial-gradient(ellipse at 50% 72%,var(--irman-season-glow,transparent),transparent 58%),
+  var(--irman-sidebar-base,linear-gradient(155deg,#203451,#101b2f 62%,#0a1425)) !important;
+ transition:background .7s ease, color .4s ease;
+}
+
+/* هماهنگی جزئیات منو با تم */
+body[data-theme="ocean"] .sidebar .nav button.active {
+ box-shadow:inset 3px 0 #75d6e8,0 7px 20px #0002;
+}
+body[data-theme="nature"] .sidebar .nav button.active {
+ box-shadow:inset 3px 0 #a5d6a7,0 7px 20px #0002;
+}
+body[data-theme="luxury"] .sidebar .nav button.active {
+ box-shadow:inset 3px 0 #e2c18a,0 7px 20px #0002;
+}
+body[data-theme="classic"] .sidebar .nav button.active {
+ box-shadow:inset 3px 0 #c4d2e2,0 7px 20px #0002;
+}
+
+/* حالت تاریک */
+body[data-mode="dark"] .sidebar {
+ filter:brightness(.88);
+}
+
+/* حفظ حرکت نرم در تغییر فصل و تم */
+@media(prefers-reduced-motion:reduce) {
+ .sidebar {transition:none!important}
+}
+
+/* IRMAN CSS BLOCK 29 */
+
+@media(max-width:650px){
+  .tablewrap th:last-child,
+  .tablewrap td:last-child{
+    position:sticky;
+    right:0;
+    z-index:2;
+    background:#fff;
+    box-shadow:-5px 0 9px #17233812;
+  }
+  .tablewrap th:last-child{
+    z-index:3;
+    background:#f8f9fb;
+  }
+  .tablewrap td:last-child{
+    min-width:58px;
+    width:58px;
+    padding:6px;
+  }
+  .unit-actions-mobile summary{
+    width:38px;
+    height:38px;
+  }
+}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 30 */
+
+.irman-unit-mobile-list{display:none}
+@media(max-width:650px){
+ .tablewrap{display:none!important}
+ .irman-unit-mobile-list{display:flex;flex-direction:column;gap:5px;margin-top:8px}
+ .irman-unit-mobile-row{display:grid;grid-template-columns:74px minmax(0,1fr) 48px 34px;align-items:center;gap:7px;min-height:43px;padding:5px 8px;border:1px solid var(--line);border-radius:9px;background:var(--card,rgba(255,255,255,.06));cursor:pointer}
+ .irman-unit-mobile-no{font-size:12px;white-space:nowrap}
+ .irman-unit-mobile-name{font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .irman-unit-mobile-count{font-size:11px;text-align:center;white-space:nowrap;color:var(--muted)}
+ .irman-unit-mobile-row .unit-actions-mobile{justify-self:end}
+ .irman-unit-mobile-row .unit-actions-mobile summary{width:30px;height:32px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 31 */
+
+@media(max-width:650px){
+ .irman-unit-mobile-row{grid-template-columns:68px minmax(0,1fr) 43px 70px 30px}
+ .irman-unit-mobile-status{font-size:10px;white-space:nowrap;text-align:center;color:var(--muted)}
+}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+/* IRMAN CSS BLOCK 32 */
+
+.irman-unit-profile{display:flex;flex-direction:column;gap:9px;direction:rtl}
+.irman-profile-heading{display:flex;align-items:center;justify-content:space-between;padding:8px 12px;border-radius:11px;background:linear-gradient(120deg,#152b49,#263d5d);color:#fff;border:1px solid #c5a45b66}
+.irman-profile-heading span{font-size:11px;opacity:.8}
+.irman-profile-heading strong{font-size:16px;color:#e8c879}
+.irman-profile-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.irman-profile-row{display:flex;align-items:center;justify-content:space-between;gap:5px;padding:7px 9px;min-height:34px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);min-width:0}
+.irman-profile-row span{font-size:10px;color:var(--muted);flex-shrink:0}
+.irman-profile-row strong{font-size:11px;text-align:left;overflow-wrap:anywhere}
+.irman-profile-history{display:flex;flex-direction:column;gap:6px}
+.irman-profile-history-title{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800}
+.irman-profile-history-title small{font-size:10px;font-weight:400;color:var(--muted)}
+.irman-history-item{padding:8px;border:1px solid var(--line);border-radius:9px;background:var(--panel2)}
+.irman-history-head{display:flex;justify-content:space-between;gap:6px;align-items:center}
+.irman-history-head strong{font-size:11px}
+.irman-history-head small{font-size:9px;color:var(--muted)}
+.irman-history-changes{margin-top:5px;display:flex;flex-direction:column;gap:3px}
+.irman-history-change{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:10px;border-top:1px solid var(--line);padding-top:4px;min-width:0}
+.irman-history-change>span{color:var(--muted);flex-shrink:0}
+.irman-history-change>div{display:flex;align-items:center;gap:5px;flex-wrap:nowrap;min-width:0}
+.irman-history-change del{color:#c66;font-size:10px}
+.irman-history-change b{color:#b18b42}
+.irman-history-change strong{font-size:10px;overflow-wrap:anywhere}
+.irman-history-empty{font-size:10px;color:var(--muted)}
+.irman-profile-actions{display:flex;justify-content:flex-end;gap:6px}
+@media(max-width:650px){
+ .irman-unit-profile{gap:7px}
+ .irman-profile-rows{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+ .irman-profile-row{padding:6px 7px;min-height:31px;gap:3px}
+ .irman-profile-row span{font-size:9px}
+ .irman-profile-row strong{font-size:10px}
+ .irman-profile-heading{padding:7px 10px}
+ .irman-profile-heading strong{font-size:15px}
+ .irman-history-item{padding:7px}
+ .irman-history-change{font-size:9px;gap:4px}
+ .irman-history-change>div{gap:3px}
+ .irman-history-change del,.irman-history-change strong{font-size:9px}
+}
+.irman-history-one-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.irman-history-one-line .irman-history-action{font-size:10px;white-space:nowrap}
+.irman-history-one-line .irman-history-changes{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;min-width:0;margin:0}
+.irman-history-one-line .irman-history-change{display:flex;align-items:center;gap:4px;border:0;padding:0;white-space:nowrap}
+.irman-history-one-line .irman-history-date{font-size:9px;color:var(--muted);white-space:nowrap}
+.irman-history-one-line .irman-history-empty{font-size:9px;white-space:nowrap}
+@media(max-width:650px){.irman-history-one-line{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.irman-history-one-line .irman-history-action{font-size:9px}.irman-history-one-line .irman-history-date{font-size:8px}.irman-history-one-line .irman-history-change{font-size:8px}}
+
+/* IRMAN MOBILE SNOWMAN POSITION FIX */
+@media(max-width:650px){body[data-season="winter"] .masthead #irmanSeasonArt{width:46px!important;height:46px!important;left:auto!important;right:calc(100% + 6px)!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;z-index:6!important}}
+
+
+/* IRMAN SEASONAL CARD COLORS V1 */
+body[data-season="spring"] .irman-card,
+body[data-season="spring"] .irman-collection-card{
+  background:linear-gradient(145deg,#e1f7e8,#75c995)!important;
+  border-color:#54ad79!important;
+}
+body[data-season="spring"] .irman-card:nth-child(4n+2){background:linear-gradient(145deg,#d9f0ff,#79bce8)!important}
+body[data-season="spring"] .irman-card:nth-child(4n+3){background:linear-gradient(145deg,#fff0cf,#f2bd65)!important}
+body[data-season="spring"] .irman-card:nth-child(4n+4){background:linear-gradient(145deg,#f9dff0,#dc91c0)!important}
+
+body[data-season="summer"] .irman-card,
+body[data-season="summer"] .irman-collection-card{
+  background:linear-gradient(145deg,#fff0b8,#f5bd48)!important;
+  border-color:#dfa52c!important;
+}
+body[data-season="summer"] .irman-card:nth-child(4n+2){background:linear-gradient(145deg,#ffe0d5,#f28b70)!important}
+body[data-season="summer"] .irman-card:nth-child(4n+3){background:linear-gradient(145deg,#d7f4ed,#59c4ae)!important}
+body[data-season="summer"] .irman-card:nth-child(4n+4){background:linear-gradient(145deg,#dceaff,#79a9e8)!important}
+
+body[data-season="autumn"] .irman-card,
+body[data-season="autumn"] .irman-collection-card{
+  background:linear-gradient(145deg,#f8dfc5,#d99559)!important;
+  border-color:#c47b3e!important;
+}
+body[data-season="autumn"] .irman-card:nth-child(4n+2){background:linear-gradient(145deg,#f6d5d2,#d77e75)!important}
+body[data-season="autumn"] .irman-card:nth-child(4n+3){background:linear-gradient(145deg,#f5e8b8,#d5b45a)!important}
+body[data-season="autumn"] .irman-card:nth-child(4n+4){background:linear-gradient(145deg,#e5d9f3,#a68bc9)!important}
+
+body[data-season="winter"] .irman-card,
+body[data-season="winter"] .irman-collection-card{
+  background:linear-gradient(145deg,#d9edff,#78b7e5)!important;
+  border-color:#5b9dcc!important;
+}
+body[data-season="winter"] .irman-card:nth-child(4n+2){background:linear-gradient(145deg,#e5e9f8,#9aaedb)!important}
+body[data-season="winter"] .irman-card:nth-child(4n+3){background:linear-gradient(145deg,#d7f3ef,#72c7ba)!important}
+body[data-season="winter"] .irman-card:nth-child(4n+4){background:linear-gradient(145deg,#f8e6d5,#e2ad7b)!important}
+
+
+/* IRMAN SPRING TREE ANIMATION V1 */
+body[data-season="spring"] .sidebar #irmanSeasonArt{
+ opacity:.88!important;
+}
+body[data-season="spring"] .sidebar #irmanSeasonArt .spring-art{
+ width:100%!important;
+ height:100%!important;
+ overflow:visible!important;
+ filter:drop-shadow(0 5px 10px #07142666);
+}
+.spring-tree-crown{
+ transform-box:fill-box;
+ transform-origin:50% 90%;
+ animation:springTreeBreeze 5s ease-in-out infinite;
+}
+.spring-blossoms{
+ animation:springBlossomColor 7s ease-in-out infinite alternate;
+}
+.spring-falling-petals{
+ animation:springPetalFall 5s ease-in-out infinite;
+}
+.spring-bird-one{
+ animation:springBirdOne 8s ease-in-out infinite;
+}
+.spring-bird-two{
+ animation:springBirdTwo 10s ease-in-out infinite;
+}
+@keyframes springTreeBreeze{
+ 0%,100%{transform:rotate(-1deg)}
+ 50%{transform:rotate(1.5deg)}
+}
+@keyframes springBlossomColor{
+ 0%{filter:hue-rotate(-8deg) saturate(.9);opacity:.82}
+ 50%{filter:hue-rotate(8deg) saturate(1.2);opacity:1}
+ 100%{filter:hue-rotate(-3deg) saturate(1.05);opacity:.9}
+}
+@keyframes springPetalFall{
+ 0%{transform:translate(0,-12px) rotate(0);opacity:0}
+ 15%{opacity:1}
+ 75%{transform:translate(-12px,35px) rotate(130deg);opacity:.9}
+ 100%{transform:translate(9px,65px) rotate(240deg);opacity:0}
+}
+@keyframes springBirdOne{
+ 0%,100%{transform:translate(205px,25px)}
+ 50%{transform:translate(145px,5px)}
+}
+@keyframes springBirdTwo{
+ 0%,100%{transform:translate(5px,155px)}
+ 50%{transform:translate(65px,125px)}
+}
+@media(prefers-reduced-motion:reduce){
+ .spring-tree-crown,.spring-blossoms,.spring-falling-petals,
+ .spring-bird-one,.spring-bird-two{animation:none!important}
+}
+
+/* IRMAN READABILITY BASELINE V1 */
+.irman-history-one-line .irman-history-action,
+.irman-history-one-line .irman-history-date,
+.irman-history-one-line .irman-history-empty,
+.irman-history-one-line .irman-history-change,
+.irman-profile-row span,
+.irman-profile-row strong,
+.irman-profile-history-title small,
+.irman-history-head strong,
+.irman-history-head small,
+.irman-history-change,
+.irman-history-change del,
+.irman-history-change strong,
+.irman-history-empty {
+  font-size:11px!important;
+}
+@media(max-width:650px){
+ .irman-history-one-line .irman-history-action,
+ .irman-history-one-line .irman-history-date,
+ .irman-history-one-line .irman-history-empty,
+ .irman-history-one-line .irman-history-change,
+ .irman-profile-row span,
+ .irman-profile-row strong,
+ .irman-history-change,
+ .irman-history-change del,
+ .irman-history-change strong {
+   font-size:11px!important;
+ }
+}
