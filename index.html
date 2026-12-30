@@ -1,11 +1,11 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#101b2d"><meta name="description" content="سامانه حرفه‌ای مدیریت ساختمان">
+<meta name="theme-color" content="#101b2d"><meta name="description" content="Ø³Ø§Ù…Ø§Ù†Ù‡ Ø­Ø±ÙÙ‡â€ŒØ§ÛŒ Ù…Ø¯ÛŒØ±ÛŒØª Ø³Ø§Ø®ØªÙ…Ø§Ù†">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/svg+xml" href="icon-install.svg">
-<title>سامانه مدیریت ساختمان</title>
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<title>Ø³Ø§Ù…Ø§Ù†Ù‡ Ù…Ø¯ÛŒØ±ÛŒØª Ø³Ø§Ø®ØªÙ…Ø§Ù†</title>
 
 
 
@@ -61,16 +61,16 @@
 <body>
 <div class="app">
 <aside class="sidebar">
- <div class="brand"><div class="brandmark">⌂</div><div><b id="brandBuildingName">مدیریت ساختمان</b><small>سامانه هوشمند مدیریت</small></div></div>
+ <div class="brand"><div class="brandmark">âŒ‚</div><div><b id="brandBuildingName">Ù…Ø¯ÛŒØ±ÛŒØª Ø³Ø§Ø®ØªÙ…Ø§Ù†</b><small>Ø³Ø§Ù…Ø§Ù†Ù‡ Ù‡ÙˆØ´Ù…Ù†Ø¯ Ù…Ø¯ÛŒØ±ÛŒØª</small></div></div>
  <nav class="nav">
-  <button class="active" data-page="dashboard"><span>▦</span>داشبورد</button>
-  <button data-page="units"><span>▤</span>واحدها و ساکنان</button>
-  <button data-page="finance"><span>◈</span>امور مالی</button>
-  <button data-page="maintenance"><span>⚙</span>تعمیرات و نگهداری</button>
-  <button data-page="reports"><span>▥</span>گزارش‌ها</button>
-  <button data-page="settings"><span>⚙</span>تنظیمات</button>
+  <button class="active" data-page="dashboard"><span>â–¦</span>Ø¯Ø§Ø´Ø¨ÙˆØ±Ø¯</button>
+  <button data-page="units"><span>â–¤</span>ÙˆØ§Ø­Ø¯Ù‡Ø§ Ùˆ Ø³Ø§Ú©Ù†Ø§Ù†</button>
+  <button data-page="finance"><span>â—ˆ</span>Ø§Ù…ÙˆØ± Ù…Ø§Ù„ÛŒ</button>
+  <button data-page="maintenance"><span>âš™</span>ØªØ¹Ù…ÛŒØ±Ø§Øª Ùˆ Ù†Ú¯Ù‡Ø¯Ø§Ø±ÛŒ</button>
+  <button data-page="reports"><span>â–¥</span>Ú¯Ø²Ø§Ø±Ø´â€ŒÙ‡Ø§</button>
+  <button data-page="settings"><span>âš™</span>ØªÙ†Ø¸ÛŒÙ…Ø§Øª</button>
  </nav>
- <div class="side-bottom">حالت اجرا: محلی و بدون نیاز به اینترنت<br>برای جابه‌جایی دستگاه، «بسته انتقال» تهیه کنید.</div>
+ <div class="side-bottom">Ø­Ø§Ù„Øª Ø§Ø¬Ø±Ø§: Ù…Ø­Ù„ÛŒ Ùˆ Ø¨Ø¯ÙˆÙ† Ù†ÛŒØ§Ø² Ø¨Ù‡ Ø§ÛŒÙ†ØªØ±Ù†Øª<br>Ø¨Ø±Ø§ÛŒ Ø¬Ø§Ø¨Ù‡â€ŒØ¬Ø§ÛŒÛŒ Ø¯Ø³ØªÚ¯Ø§Ù‡ØŒ Â«Ø¨Ø³ØªÙ‡ Ø§Ù†ØªÙ‚Ø§Ù„Â» ØªÙ‡ÛŒÙ‡ Ú©Ù†ÛŒØ¯.</div>
 </aside>
  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
  <main class="main">
@@ -81,12 +81,12 @@
 
   <div class="mast-brand">
    
-   <button type="button" class="mast-logo" id="mastLogoButton" title="انتخاب تصویر ساختمان"><img id="mastLogoImage" alt="تصویر ساختمان" style="display:none"><span id="mastLogoFallback">⌂</span></button><input type="file" id="mastLogoFile" accept="image/*" hidden>
-   <div style="min-width:0"><div class="mast-title" id="mastBuildingName">ایرمان</div><div class="mast-sub">سامانه هوشمند مدیریت ساختمان</div><div class="mast-page"><span id="pageTitle">داشبورد</span> · <span id="todayText"></span></div></div>
+   <button type="button" class="mast-logo" id="mastLogoButton" title="Ø§Ù†ØªØ®Ø§Ø¨ ØªØµÙˆÛŒØ± Ø³Ø§Ø®ØªÙ…Ø§Ù†"><img id="mastLogoImage" alt="ØªØµÙˆÛŒØ± Ø³Ø§Ø®ØªÙ…Ø§Ù†" style="display:none"><span id="mastLogoFallback">âŒ‚</span></button><input type="file" id="mastLogoFile" accept="image/*" hidden>
+   <div style="min-width:0"><div class="mast-title" id="mastBuildingName">Ø§ÛŒØ±Ù…Ø§Ù†</div><div class="mast-sub">Ø³Ø§Ù…Ø§Ù†Ù‡ Ù‡ÙˆØ´Ù…Ù†Ø¯ Ù…Ø¯ÛŒØ±ÛŒØª Ø³Ø§Ø®ØªÙ…Ø§Ù†</div><div class="mast-page"><span id="pageTitle">Ø¯Ø§Ø´Ø¨ÙˆØ±Ø¯</span> Â· <span id="todayText"></span></div></div>
   </div>
   <div class="mast-actions">
-   <div class="online-pill" title="وضعیت همین دستگاه؛ شمارش دستگاه‌های دیگر نیازمند سرور است"><span class="live-dot"></span><span dir="ltr">1 آنلاین</span></div>
-   <div class="mast-buttons"><button class="btn light mobilemenu" id="menuBtn" aria-label="بازکردن منو">☰</button><button class="quick-toggle" id="quickToggle" aria-label="دسترسی سریع" aria-expanded="false">+</button>
+   <div class="online-pill" title="ÙˆØ¶Ø¹ÛŒØª Ù‡Ù…ÛŒÙ† Ø¯Ø³ØªÚ¯Ø§Ù‡Ø› Ø´Ù…Ø§Ø±Ø´ Ø¯Ø³ØªÚ¯Ø§Ù‡â€ŒÙ‡Ø§ÛŒ Ø¯ÛŒÚ¯Ø± Ù†ÛŒØ§Ø²Ù…Ù†Ø¯ Ø³Ø±ÙˆØ± Ø§Ø³Øª"><span class="live-dot"></span><span dir="ltr">1 Ø¢Ù†Ù„Ø§ÛŒÙ†</span></div>
+   <div class="mast-buttons"><button class="btn light mobilemenu" id="menuBtn" aria-label="Ø¨Ø§Ø²Ú©Ø±Ø¯Ù† Ù…Ù†Ùˆ">â˜°</button><button class="quick-toggle" id="quickToggle" aria-label="Ø¯Ø³ØªØ±Ø³ÛŒ Ø³Ø±ÛŒØ¹" aria-expanded="false">+</button>
 <span id="irmanSeasonHome" hidden></span>
 <div class="irman-season-art" id="irmanSeasonArt" aria-hidden="true">
 <svg class="season-art spring-art" viewBox="0 0 240 260" role="img">
@@ -185,18 +185,18 @@
  </filter>
 </defs>
 
-<!-- سایه -->
+<!-- Ø³Ø§ÛŒÙ‡ -->
 <ellipse cx="51" cy="94" rx="29" ry="4" fill="#243b55" opacity=".22" filter="url(#snowShadow3D)"/>
 
-<!-- بدن -->
+<!-- Ø¨Ø¯Ù† -->
 <circle cx="50" cy="68" r="25" fill="url(#snowBody3D)" stroke="#91b1c9" stroke-width="1.5"/>
 <ellipse cx="40" cy="54" rx="8" ry="4" fill="#fff" opacity=".7"/>
 
-<!-- سر -->
+<!-- Ø³Ø± -->
 <circle cx="50" cy="35" r="18" fill="url(#snowHead3D)" stroke="#9eb8cc" stroke-width="1.5"/>
 <ellipse cx="43" cy="23" rx="7" ry="3" fill="#fff" opacity=".8"/>
 
-<!-- کلاه بابانوئل -->
+<!-- Ú©Ù„Ø§Ù‡ Ø¨Ø§Ø¨Ø§Ù†ÙˆØ¦Ù„ -->
 <path d="M32 23Q35 8 55 5Q67 5 70 17Q59 13 53 27Z"
  fill="url(#santaRed3D)" stroke="#a51a2c" stroke-width="1.2"/>
 <path d="M34 20Q49 15 68 19L70 25Q50 21 32 27Z"
@@ -204,7 +204,7 @@
 <circle cx="70" cy="17" r="5.5" fill="url(#snowWhite3D)" stroke="#b8cbd9" stroke-width="1"/>
 <circle cx="68" cy="15" r="1.8" fill="#fff"/>
 
-<!-- چشم‌ها -->
+<!-- Ú†Ø´Ù…â€ŒÙ‡Ø§ -->
 <g class="snow-eyes">
  <circle cx="44" cy="34" r="3" fill="#26364b"/>
  <circle cx="57" cy="34" r="3" fill="#26364b"/>
@@ -212,11 +212,11 @@
  <circle cx="58" cy="33" r=".9" fill="#fff"/>
 </g>
 
-<!-- بینی هویجی -->
+<!-- Ø¨ÛŒÙ†ÛŒ Ù‡ÙˆÛŒØ¬ÛŒ -->
 <path class="snow-carrot" d="M49 38L66 41L49 44Z" fill="#f28a32" stroke="#c76a25" stroke-width=".8"/>
 <path d="M52 39L61 41" stroke="#ffc47d" stroke-width="1.2" stroke-linecap="round"/>
 
-<!-- دهان خندان -->
+<!-- Ø¯Ù‡Ø§Ù† Ø®Ù†Ø¯Ø§Ù† -->
 <path class="snow-mouth" d="M43 47Q50 54 58 47"
  fill="none" stroke="#493b3b" stroke-width="2.3" stroke-linecap="round"/>
 
@@ -228,53 +228,53 @@
  <path d="M53 30 Q57 25 61 29"/>
 </g>
 
-<!-- گونه‌ها -->
+<!-- Ú¯ÙˆÙ†Ù‡â€ŒÙ‡Ø§ -->
 <ellipse cx="38" cy="43" rx="4" ry="2.3" fill="#f49a9a" opacity=".55"/>
 <ellipse cx="63" cy="43" rx="4" ry="2.3" fill="#f49a9a" opacity=".55"/>
 
-<!-- دکمه‌ها -->
+<!-- Ø¯Ú©Ù…Ù‡â€ŒÙ‡Ø§ -->
 <g fill="#33465a" stroke="#718ba0" stroke-width=".7">
  <circle cx="50" cy="62" r="2.7"/>
  <circle cx="50" cy="71" r="2.7"/>
  <circle cx="50" cy="80" r="2.7"/>
 </g>
 
-<!-- دست‌ها -->
+<!-- Ø¯Ø³Øªâ€ŒÙ‡Ø§ -->
 <path class="snow-arm-left" d="M28 62L15 50L11 40" stroke="#80532f" stroke-width="3.5" fill="none" stroke-linecap="round"/>
 <path class="snow-arm-right" d="M72 62L85 50L89 40" stroke="#80532f" stroke-width="3.5" fill="none" stroke-linecap="round"/>
 </svg>
 </div></div>
   </div>
   <div class="quick-glass" id="quickGlass">
-   <button onclick="openUnit();closeQuick()">＋ ثبت واحد جدید<span>افزودن واحد و ساکن</span></button>
-   <button onclick="openTransaction();closeQuick()">◈ ثبت تراکنش مالی<span>دریافت یا پرداخت</span></button>
-   <button onclick="openMaintenance();closeQuick()">⚙ ثبت تعمیرات<span>درخواست نگهداری</span></button>
-   <button onclick="go('reports');closeQuick()">▥ مشاهده گزارش‌ها<span>گزارش‌های ساختمان</span></button>
+   <button onclick="openUnit();closeQuick()">ï¼‹ Ø«Ø¨Øª ÙˆØ§Ø­Ø¯ Ø¬Ø¯ÛŒØ¯<span>Ø§ÙØ²ÙˆØ¯Ù† ÙˆØ§Ø­Ø¯ Ùˆ Ø³Ø§Ú©Ù†</span></button>
+   <button onclick="openTransaction();closeQuick()">â—ˆ Ø«Ø¨Øª ØªØ±Ø§Ú©Ù†Ø´ Ù…Ø§Ù„ÛŒ<span>Ø¯Ø±ÛŒØ§ÙØª ÛŒØ§ Ù¾Ø±Ø¯Ø§Ø®Øª</span></button>
+   <button onclick="openMaintenance();closeQuick()">âš™ Ø«Ø¨Øª ØªØ¹Ù…ÛŒØ±Ø§Øª<span>Ø¯Ø±Ø®ÙˆØ§Ø³Øª Ù†Ú¯Ù‡Ø¯Ø§Ø±ÛŒ</span></button>
+   <button onclick="go('reports');closeQuick()">â–¥ Ù…Ø´Ø§Ù‡Ø¯Ù‡ Ú¯Ø²Ø§Ø±Ø´â€ŒÙ‡Ø§<span>Ú¯Ø²Ø§Ø±Ø´â€ŒÙ‡Ø§ÛŒ Ø³Ø§Ø®ØªÙ…Ø§Ù†</span></button>
   </div>
  </div>
 </header>
  <section class="content" id="view"></section>
 </main>
 </div>
-<div class="onboard" id="onboard"><div class="welcome-card"><div class="welcome-logo">⌂</div><h2>به سامانه مدیریت ساختمان خوش آمدید</h2><p>برای آغاز کار، نام ساختمان را وارد کنید.<br>این نام در سربرگ و گزارش‌های برنامه نمایش داده می‌شود و بعداً از بخش تنظیمات قابل تغییر است.</p><form id="onboardForm"><div class="field"><label for="firstBuildingName">نام ساختمان</label><input id="firstBuildingName" required maxlength="80" placeholder="مثلاً ساختمان سرو"></div><button class="btn gold">شروع مدیریت ساختمان</button></form><div class="onboard-note">اطلاعات شما به‌صورت محلی روی همین دستگاه نگهداری می‌شود.</div></div></div>
-<div class="modalback" id="modalBack"><div class="modal"><div class="modalhead"><h3 id="modalTitle"></h3><button class="x" id="closeModal">✕</button></div><div id="modalBody"></div></div></div>
+<div class="onboard" id="onboard"><div class="welcome-card"><div class="welcome-logo">âŒ‚</div><h2>Ø¨Ù‡ Ø³Ø§Ù…Ø§Ù†Ù‡ Ù…Ø¯ÛŒØ±ÛŒØª Ø³Ø§Ø®ØªÙ…Ø§Ù† Ø®ÙˆØ´ Ø¢Ù…Ø¯ÛŒØ¯</h2><p>Ø¨Ø±Ø§ÛŒ Ø¢ØºØ§Ø² Ú©Ø§Ø±ØŒ Ù†Ø§Ù… Ø³Ø§Ø®ØªÙ…Ø§Ù† Ø±Ø§ ÙˆØ§Ø±Ø¯ Ú©Ù†ÛŒØ¯.<br>Ø§ÛŒÙ† Ù†Ø§Ù… Ø¯Ø± Ø³Ø±Ø¨Ø±Ú¯ Ùˆ Ú¯Ø²Ø§Ø±Ø´â€ŒÙ‡Ø§ÛŒ Ø¨Ø±Ù†Ø§Ù…Ù‡ Ù†Ù…Ø§ÛŒØ´ Ø¯Ø§Ø¯Ù‡ Ù…ÛŒâ€ŒØ´ÙˆØ¯ Ùˆ Ø¨Ø¹Ø¯Ø§Ù‹ Ø§Ø² Ø¨Ø®Ø´ ØªÙ†Ø¸ÛŒÙ…Ø§Øª Ù‚Ø§Ø¨Ù„ ØªØºÛŒÛŒØ± Ø§Ø³Øª.</p><form id="onboardForm"><div class="field"><label for="firstBuildingName">Ù†Ø§Ù… Ø³Ø§Ø®ØªÙ…Ø§Ù†</label><input id="firstBuildingName" required maxlength="80" placeholder="Ù…Ø«Ù„Ø§Ù‹ Ø³Ø§Ø®ØªÙ…Ø§Ù† Ø³Ø±Ùˆ"></div><button class="btn gold">Ø´Ø±ÙˆØ¹ Ù…Ø¯ÛŒØ±ÛŒØª Ø³Ø§Ø®ØªÙ…Ø§Ù†</button></form><div class="onboard-note">Ø§Ø·Ù„Ø§Ø¹Ø§Øª Ø´Ù…Ø§ Ø¨Ù‡â€ŒØµÙˆØ±Øª Ù…Ø­Ù„ÛŒ Ø±ÙˆÛŒ Ù‡Ù…ÛŒÙ† Ø¯Ø³ØªÚ¯Ø§Ù‡ Ù†Ú¯Ù‡Ø¯Ø§Ø±ÛŒ Ù…ÛŒâ€ŒØ´ÙˆØ¯.</div></div></div>
+<div class="modalback" id="modalBack"><div class="modal"><div class="modalhead"><h3 id="modalTitle"></h3><button class="x" id="closeModal">âœ•</button></div><div id="modalBody"></div></div></div>
 <div class="modalback" id="dateBack"><div class="datebox">
- <div class="datehead"><button id="prevMonth">‹</button><strong id="dateCaption"></strong><button id="nextMonth">›</button></div>
+ <div class="datehead"><button id="prevMonth">â€¹</button><strong id="dateCaption"></strong><button id="nextMonth">â€º</button></div>
  <div class="datehead"><select id="monthSelect"></select><select id="yearSelect"></select></div>
  <div class="dategrid" id="dateGrid"></div>
- <div class="datefoot"><button class="btn light" id="todayBtn">امروز</button><div><button class="btn light" id="cancelDate">انصراف</button> <button class="btn gold" id="confirmDate">تأیید</button></div></div>
+ <div class="datefoot"><button class="btn light" id="todayBtn">Ø§Ù…Ø±ÙˆØ²</button><div><button class="btn light" id="cancelDate">Ø§Ù†ØµØ±Ø§Ù</button> <button class="btn gold" id="confirmDate">ØªØ£ÛŒÛŒØ¯</button></div></div>
 </div></div>
 <div class="security-lock" id="securityLock">
  <div class="security-lock-card">
-  <div class="welcome-logo">⌂</div>
-  <h2>قفل ایرمان</h2>
-  <p>برای ورود به برنامه، رمز عددی خود را وارد کنید.</p>
+  <div class="welcome-logo">âŒ‚</div>
+  <h2>Ù‚ÙÙ„ Ø§ÛŒØ±Ù…Ø§Ù†</h2>
+  <p>Ø¨Ø±Ø§ÛŒ ÙˆØ±ÙˆØ¯ Ø¨Ù‡ Ø¨Ø±Ù†Ø§Ù…Ù‡ØŒ Ø±Ù…Ø² Ø¹Ø¯Ø¯ÛŒ Ø®ÙˆØ¯ Ø±Ø§ ÙˆØ§Ø±Ø¯ Ú©Ù†ÛŒØ¯.</p>
   <form id="securityLockForm">
    <div class="field">
-    <label for="securityUnlockPin">رمز ورود</label>
+    <label for="securityUnlockPin">Ø±Ù…Ø² ÙˆØ±ÙˆØ¯</label>
     <input id="securityUnlockPin" name="unlockPin" type="password" inputmode="numeric" maxlength="8" autocomplete="current-password" required>
    </div>
-   <button class="btn gold" type="submit">ورود به برنامه</button>
+   <button class="btn gold" type="submit">ÙˆØ±ÙˆØ¯ Ø¨Ù‡ Ø¨Ø±Ù†Ø§Ù…Ù‡</button>
   </form>
   <p id="securityLockMessage" class="security-lock-message"></p>
  </div>
@@ -375,6 +375,7 @@
 
 
 <!-- IRMAN_UNIT_NUMERIC_SORT_V1 -->
+
 
 
 
